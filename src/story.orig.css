@@ -1,0 +1,631 @@
+
+body {
+  background: #0b1018;
+  color: #e9eef7;
+  font-family: 'Malgun Gothic', sans-serif;
+}
+
+#story {
+  margin: 0 auto;
+}
+
+#passages {
+  max-width: 780px;
+  margin: 5vh auto;
+}
+
+.passage {
+  line-height: 1.9;
+  font-size: 1.08rem;
+}
+
+.intro-scene {
+  max-width: 650px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.intro-time {
+  color: #aab4c2;
+  font-size: 16px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.intro-photo {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto 35px;
+}
+
+.intro-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.intro-story {
+  text-align: left;
+  line-height: 2;
+  margin: 30px auto 35px;
+}
+
+.intro-choices a {
+  display: block;
+  padding: 14px;
+  margin: 12px 0;
+  border: 1px solid #777;
+  border-radius: 8px;
+  color: #e9eef7;
+  text-decoration: none;
+}
+
+.intro-choices a:hover {
+  background: #303d50;
+  color: white;
+}
+
+
+/* 6rmo7KeQ 카카오톡 장면 */
+
+.f5-chat-scene {
+  max-width: 650px;
+  margin: 35px auto;
+  text-align: center;
+  font-family: 'Malgun Gothic', sans-serif;
+}
+
+.f5-chat-heading {
+  margin-bottom: 30px;
+  line-height: 1.9;
+}
+
+.f5-chat-time {
+  color: #aab4c2;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.f5-chat-heading p {
+  color: #e9eef7;
+  font-size: 16px;
+}
+
+.f5-chat-phone {
+  width: 310px;
+  max-width: 100%;
+  height: 490px;
+  margin: 0 auto 25px;
+  background: #b2c7d9;
+  border: 7px solid #252932;
+  border-radius: 28px;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 12px 45px rgba(0,0,0,0.5);
+}
+
+.f5-chat-header {
+  background: #a1b7ca;
+  color: #1c2530;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.f5-chat-back {
+  font-size: 28px;
+}
+
+.f5-chat-menu {
+  font-size: 23px;
+}
+
+.f5-chat-messages {
+  flex: 1;
+  min-height: 0;
+  padding: 18px 12px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.f5-chat-message {
+  max-width: 90%;
+  animation: f5-message-in 0.3s ease;
+}
+
+.f5-chat-message.friend {
+  align-self: flex-start;
+}
+
+.f5-chat-message.me {
+  align-self: flex-end;
+}
+
+.f5-chat-sender {
+  color: #293b4b;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.f5-chat-bubble {
+  background: #fff;
+  color: #20242a;
+  border-radius: 10px;
+  padding: 11px 13px;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.f5-chat-message.me .f5-chat-bubble {
+  background: #fee500;
+}
+
+.f5-chat-bottom {
+  height: 54px;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  color: #666;
+}
+
+.f5-chat-input {
+  flex: 1;
+  height: 28px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+}
+
+.f5-chat-next {
+  width: 310px;
+  max-width: 100%;
+  padding: 14px;
+  background: #182333;
+  color: #e9eef7;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.f5-chat-next:hover {
+  background: #304259;
+}
+
+.f5-chat-next:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.f5-chat-hint {
+  color: #8b96a6;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.f5-chat-vanish {
+  animation: f5-vanish 0.55s ease forwards;
+}
+
+@keyframes f5-message-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes f5-vanish {
+  0% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    filter: blur(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .f5-chat-message,
+  .f5-chat-vanish {
+    animation-duration: 0.01ms;
+  }
+}
+
+
+/* 나방 발생 노드 */
+
+.moth-scene {
+  max-width: 650px;
+  margin: 45px auto;
+  text-align: center;
+  color: #e9eef7;
+  font-family: 'Malgun Gothic', sans-serif;
+}
+
+.moth-opening,
+.moth-narration {
+  text-align: left;
+  line-height: 2.2;
+  margin: 35px auto;
+  max-width: 550px;
+}
+
+.moth-opening p,
+.moth-narration p {
+  margin-bottom: 22px;
+}
+
+.moth-phone-area {
+  margin: 45px auto;
+}
+
+.moth-phone {
+  width: 130px;
+  height: 220px;
+  margin: 0 auto;
+  padding: 8px;
+  background: #10151d;
+  border: 4px solid #4a5360;
+  border-radius: 23px;
+  box-sizing: border-box;
+  transform-origin: center;
+  animation: moth-vibrate 0.65s infinite;
+}
+
+.moth-phone-screen {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border-radius: 14px;
+  background: linear-gradient(#2a3852, #101723);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 35px 8px;
+}
+
+.moth-phone-screen > span {
+  font-size: 25px;
+  color: white;
+}
+
+.moth-alert {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 25px;
+  padding: 8px 5px;
+  background: #fee500;
+  color: #242424;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.moth-sound {
+  color: #8997ac;
+  font-size: 14px;
+  margin-top: 22px;
+  letter-spacing: 3px;
+}
+
+.moth-light-words {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 65px auto;
+  color: #dbe7f5;
+  font-size: 24px;
+  letter-spacing: 4px;
+}
+
+.moth-light-words span {
+  opacity: 0;
+  animation: moth-word-appear 1s ease forwards;
+}
+
+.moth-light-words span:nth-child(1) {
+  animation-delay: 0.4s;
+}
+
+.moth-light-words span:nth-child(2) {
+  animation-delay: 1.1s;
+  transform: translateX(30px);
+}
+
+.moth-light-words span:nth-child(3) {
+  animation-delay: 1.8s;
+  transform: translateX(60px);
+}
+
+.moth-mirror-button {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  margin: 35px auto;
+  padding: 17px;
+  border: 1px solid #738297;
+  border-radius: 8px;
+  background: #182333;
+  color: #e9eef7;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.moth-mirror-button:hover {
+  background: #304259;
+}
+
+.moth-mirror-reveal {
+  margin: 40px auto;
+  animation: moth-unfold 1.2s ease forwards;
+  transform-origin: top center;
+}
+
+.moth-mirror-reveal[hidden] {
+  display: none;
+}
+
+.moth-mirror-frame {
+  width: 260px;
+  height: 350px;
+  margin: 0 auto;
+  padding: 10px;
+  border: 8px solid #3b414c;
+  border-radius: 130px 130px 12px 12px;
+  background: #141a24;
+  box-sizing: border-box;
+}
+
+.moth-mirror-glass {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 115px 115px 6px 6px;
+  background: linear-gradient(
+    135deg,
+    #34475b 0%,
+    #16202d 55%,
+    #0c1119 100%
+  );
+  position: relative;
+}
+
+.moth-reflection {
+  position: absolute;
+  width: 80px;
+  height: 105px;
+  top: 105px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 45% 45% 35% 35%;
+  background: #101823;
+  box-shadow: 0 60px 0 25px #101823;
+  opacity: 0.8;
+}
+
+.moth-mirror-caption {
+  margin-top: 25px;
+  color: #aab4c2;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+@keyframes moth-vibrate {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-2px); }
+  75% { transform: translateX(2px); }
+}
+
+@keyframes moth-word-appear {
+  to { opacity: 1; }
+}
+
+@keyframes moth-unfold {
+  from {
+    opacity: 0;
+    transform: scaleY(0.05);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moth-phone,
+  .moth-light-words span,
+  .moth-mirror-reveal {
+    animation-duration: 0.01ms;
+    animation-delay: 0ms;
+  }
+}
+
+/* F5 2026-11-11: 선택지 2열 배치 (SugarCube 줄바꿈 영향 제거) */
+.intro-scene .intro-choices {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: 16px;
+  width: 100%;
+  margin: 24px auto 0;
+}
+.intro-scene .intro-choice { min-width: 0; }
+.intro-scene .intro-choice a {
+  display: flex;
+  min-height: 70px;
+  width: 100%;
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+}
+.intro-scene .intro-choices > br { display:none; }
+
+/* 나방: 글자 계단 배치 - 가(오른쪽), 볍(중간), 게(왼쪽) */
+.moth-light-words span:nth-child(1) { transform: translateX(35px); }
+.moth-light-words span:nth-child(2) { transform: translateX(0); }
+.moth-light-words span:nth-child(3) { transform: translateX(-35px); }
+
+/* 휴대폰 화면과 카카오톡 표시 비율 안정화 */
+.moth-phone { width:150px; height:240px; padding:8px; }
+.moth-phone-screen { padding:30px 10px; overflow:hidden; }
+.moth-phone-screen > br { display:none; }
+.moth-alert { flex-shrink:0; text-align:center; white-space:nowrap; }
+
+/* 실제 인물이 들어간 거울 이미지 */
+.moth-mirror-frame {
+  width:300px;
+  height:345px;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+}
+.moth-mirror-glass {
+  width:100%;
+  height:100%;
+  border-radius:0;
+  background:transparent;
+  overflow:hidden;
+}
+.moth-mirror-image {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  filter:brightness(.85) saturate(.8);
+}
+@media(max-width:430px) {
+  .intro-scene .intro-choices { gap:10px; }
+  .intro-scene .intro-choice a { padding:12px 6px; font-size:.9rem; }
+}
+
+/* 2026-11-11: 휴대폰 외곽과 화면이 어긋나지 않도록 고정 */
+.moth-scene .moth-phone {
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  align-items: stretch;
+  width: 150px;
+  height: 240px;
+  padding: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.moth-scene .moth-phone > br,
+.moth-scene .moth-phone-screen > br,
+.moth-scene .moth-light-words > br {
+  display: none !important;
+}
+.moth-scene .moth-phone-screen {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+  width: 100%;
+  padding: 26px 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.moth-scene .moth-alert {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+/* 원본 원고대로 가→볍→게 오른쪽 아래로 내려가는 계단형 */
+.moth-scene .moth-light-words {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.moth-scene .moth-light-words span {
+  display: block;
+  position: relative;
+  transform: none !important;
+  animation-name: moth-word-appear;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+.moth-scene .moth-light-words span:nth-of-type(1) { left: -46px; animation-delay: 0.4s; }
+.moth-scene .moth-light-words span:nth-of-type(2) { left: 0px; animation-delay: 1.1s; }
+.moth-scene .moth-light-words span:nth-of-type(3) { left: 46px; animation-delay: 1.8s; }
+
+
+/* ───── 흔적의 도시: 모든 유닛 공통 레이아웃 ───── */
+#ui-bar{display:none!important}#story{margin-left:0!important;min-height:100vh}
+#passages{width:min(1040px,calc(100% - 36px));max-width:1040px;margin:0 auto;padding:18px 0 38px;box-sizing:border-box}
+.passage{font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;line-height:1.8;max-width:none}
+body{background:#0b1220!important;color:#eaf0fa}
+.city-site-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 2px 15px;color:#a9bbd7;font-size:13px;letter-spacing:.035em}
+.city-brand strong{color:#f3f6ff;font-weight:600}.city-top-right{font-size:10px;letter-spacing:.2em;color:#778da9;text-align:right}
+.city-banner{width:100%;aspect-ratio:2.7/1;position:relative;overflow:hidden;border-radius:14px;border:1px solid #3b4f70;background:#202e50;box-shadow:0 22px 65px rgba(0,0,0,.27)}
+.city-banner>img{width:100%;height:100%;object-fit:cover;object-position:center 54%;display:block}
+.city-banner-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,13,29,.73) 0%,rgba(8,13,29,.27) 54%,rgba(8,13,29,.1) 100%),linear-gradient(0deg,rgba(8,13,29,.35),transparent 60%)}
+.city-banner-words{position:absolute;left:5%;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:2px;color:white;text-shadow:0 2px 15px #10192b}
+.city-banner-kicker{font-size:11px;letter-spacing:.25em;color:#dbeaff}.city-banner-words strong{font-size:clamp(26px,5vw,55px);letter-spacing:.1em;font-weight:700}.city-banner-words small{font-size:clamp(11px,1.5vw,15px);letter-spacing:.08em;color:#e9eefb}
+.city-chapter-head{text-align:center;padding:33px 10px 19px;border-bottom:1px solid #33445f;margin-bottom:16px}
+.city-chapter-kicker{font-size:11px;letter-spacing:.23em;color:#8ba9cc}.city-chapter-head h2{margin:9px 0 3px;font-size:clamp(22px,3vw,30px);line-height:1.45;color:#f4f6fc}.city-chapter-sub{font-size:12px;color:#94a5ba}
+.city-footer-nav{border-top:1px solid #33445f;padding:24px 0;margin-top:42px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.city-footer-nav>a,.city-footer-nav .city-branches a{display:inline-flex!important;align-items:center;justify-content:center;text-align:center;padding:12px 16px;border:1px solid #536d8d;border-radius:8px;background:#18273b;color:#ecf3ff!important;text-decoration:none!important;font-size:13px;transition:background .2s}
+.city-footer-nav a:hover{background:#2d4663!important;color:white!important}
+.city-nav-disabled{display:inline-flex;padding:12px 16px;border:1px solid #334156;border-radius:8px;color:#65758b;font-size:13px}
+.city-branches{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.city-branches>span{font-size:11px;color:#a5b5c9;letter-spacing:.09em}.city-branches>div{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.city-credits{border-top:1px solid #28374c;text-align:left;padding:16px 2px 6px;color:#9eafc5;font-size:12px;line-height:2}.city-credits span{color:#7f97b5;font-size:10px;letter-spacing:.13em;margin-right:9px}.city-credits strong{color:#dce7f8}
+/* 기존 효과와 UI를 가리지 않도록 콘텐츠에만 여백 부여 */
+.f5-title-scene{margin:10px auto 15px!important;padding-top:12px!important;padding-bottom:24px!important}
+.intro-scene,.moth-scene,.f5-chat-scene{margin-top:28px!important}
+@media(max-width:650px){#passages{width:calc(100% - 24px);padding-top:12px}.city-site-top{font-size:11px}.city-top-right{font-size:9px;letter-spacing:.07em}.city-banner{aspect-ratio:1.7/1}.city-banner-words{left:6%}.city-chapter-head{padding:25px 8px 16px}.city-footer-nav{align-items:stretch}.city-footer-nav>a,.city-nav-disabled,.city-branches{width:100%;box-sizing:border-box}.city-branches>div{justify-content:stretch;width:100%}.city-branches a{flex:1 1 160px}.city-credits{font-size:11px}}
+
+/* 2026-11-12: 선택한 텍스트 포함 도시 이미지 / 풀 블리드 배너 */
+.city-banner {
+  position: relative;
+  width: 100vw;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  margin-left: calc(50% - 50vw);
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none;
+  background: #121f37;
+}
+.city-banner > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+/* 새 배너 이미지에 작품명과 제목이 이미 포함되어 있으므로 이중 표기를 방지 */
+.city-banner-shade,.city-banner-words {display: none !important;}
+/* 최상단 브랜드 줄은 유지하되 배너를 화면 가장자리까지 확장 */
+#passages {overflow: visible;}
+@media (max-width: 650px) {
+  .city-banner {
+    aspect-ratio: 3 / 1;
+    min-height: 0;
+  }
+  .city-banner > img {object-fit: contain;}
+}

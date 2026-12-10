@@ -1,0 +1,116 @@
+
+<style>
+.f5-title-scene {
+  max-width: 680px;
+  margin: 7vh auto;
+  padding: 45px 25px;
+  box-sizing: border-box;
+  text-align: center;
+  color: #e9eef7;
+  font-family: 'Malgun Gothic', sans-serif;
+}
+
+.f5-title-kicker {
+  color: #8a9bb0;
+  font-size: 12px;
+  letter-spacing: 5px;
+}
+
+.f5-title-main {
+  margin: 55px 0 0;
+  color: #f1f5fb;
+  font-size: clamp(90px, 20vw, 155px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 12px;
+  text-shadow: 3px 0 #426485, -2px 0 #283e55;
+}
+
+.f5-title-subtitle {
+  margin: 24px 0;
+  font-size: 19px;
+  letter-spacing: 5px;
+  color: #ccd6e2;
+}
+
+.f5-title-line {
+  width: 70px;
+  height: 1px;
+  background: #4e647c;
+  margin: 35px auto;
+}
+
+.f5-title-tagline {
+  color: #97a8bc;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.f5-title-description {
+  margin: 65px auto 45px;
+  line-height: 2.6;
+  font-size: 16px;
+  color: #d4dfeb;
+}
+
+.f5-title-start a {
+  display: block;
+  max-width: 330px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  border: 1px solid #5a7590;
+  border-radius: 7px;
+  background: #182638;
+  color: #f1f5fb;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 3px;
+  transition: background .2s, border-color .2s;
+}
+
+.f5-title-start a:hover {
+  background: #30465e;
+  border-color: #9cb7d1;
+  color: white;
+}
+
+.f5-title-footnote {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #7c8b9e;
+}
+</style>
+
+<div class="f5-title-scene">
+
+  <div class="f5-title-kicker">
+    INTERACTIVE HYPERNARRATIVE
+  </div>
+
+  <h1 class="f5-title-main">F5</h1>
+
+  <div class="f5-title-subtitle">
+    같은 파일이 있습니다.
+  </div>
+
+  <div class="f5-title-line"></div>
+
+  <div class="f5-title-tagline">
+    새로고침해도 사라지지 않는 오류.
+  </div>
+
+  <div class="f5-title-description">
+    토요일 오전 5시.<br>
+    반복되는 알림음과 이해할 수 없는 메시지.<br>
+    익숙했던 일상에 균열이 생기기 시작한다.
+  </div>
+
+  <div class="f5-title-start">
+    [[이야기 시작하기->계속되는 알람음]]
+  </div>
+
+  <div class="f5-title-footnote">
+    당신의 선택에 따라 이야기가 달라집니다.
+  </div>
+
+</div>

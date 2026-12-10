@@ -1,0 +1,2936 @@
+/* F5 : 같은 파일이 있습니다. — Twee3 소스. build.py가 이 파일을 읽어 Twine/SugarCube HTML을 만든다.
+   {{IMG:이름}} 은 src/assets 이미지를 data URI로 바꾸는 자리표시자다.
+   태그: 원본 / 원본수정 / 노션추가 / 재구성(원본 유실 후 다시 만든 것) / 미완성 / 보존분기 */
+
+:: 계속되는 알람음 [원본수정 S02] {"position":"825,250","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->F5 : 같은 파일이 있습니다.]]</div>
+
+<div class="intro-scene">
+
+  <div class="intro-time">토요일 오전 5:00</div>
+
+  <div class="intro-photo intro-photo-anim">
+    <img
+  	src="{{IMG:intro_phone}}"
+  	alt="침대 위에 놓인 휴대폰에 카카오톡 알림이 뜬다"
+  >
+  </div>
+
+  <div class="intro-story">
+    <p>토요일 오전 5시부터 예의 없이 울리는 알람 소리.</p>
+
+    <p>이게 몇 번째인지 모르겠다.</p>
+
+    <p>머리맡에서 여전히 시끄럽게 울리는 핸드폰을 향해….</p>
+  </div>
+
+  <div class="intro-choices"><div class="intro-choice">[[손을 뻗는다.->6rmo7KeQ]]</div><div class="intro-choice">[[애써 무시한다.->나방 발생]]</div></div>
+
+</div>
+
+<div class="f5-story-next">[[다음 이야기->6rmo7KeQ]]</div>
+
+:: 6rmo7KeQ [원본수정 M01] {"position":"750,375","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->계속되는 알람음]]</div>
+
+
+<div class="f5-chat-scene">
+
+  <div class="f5-chat-heading">
+    <div class="f5-chat-time">토요일 오전 5:00</div>
+    <p>핸드폰을 눌러 카톡이 누구에게 왔는지 확인했다.</p>
+  </div>
+
+  <div class="f5-chat-phone">
+    <div class="f5-chat-header">
+      <span class="f5-chat-back">‹</span>
+      <span>친구2</span>
+      <span class="f5-chat-menu">⋮</span>
+    </div>
+
+    <div id="f5-chat-messages"
+         class="f5-chat-messages"
+         aria-live="polite">
+    </div>
+
+    <div class="f5-chat-bottom">
+      <span>＋</span>
+      <span class="f5-chat-input"></span>
+      <span>☰</span>
+    </div>
+  </div>
+
+  <button id="f5-chat-next"
+          class="f5-chat-next"
+          type="button">
+    화면을 눌러 대화를 확인한다
+  </button>
+
+  <p id="f5-chat-hint" class="f5-chat-hint">
+    클릭하여 계속
+  </p>
+
+</div><div class="f5-story-next"><span id="f5-chat-continue" class="f5-next" hidden>[[다음 이야기->이67OA]]</span></div><<done>>
+  <<run setup.initF5Chat()>>
+<</done>>
+
+:: 나방 발생 [원본수정 보존분기 M02] {"position":"900,375","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->계속되는 알람음]]</div>
+
+
+<div class="moth-scene">
+
+  <div class="moth-opening">
+    <p>베개로 애써 귀를 막았다.</p>
+
+    <p>
+      핸드폰은 내 반응을 조롱하듯
+      더욱 짧은 간격으로 울리기 시작했다.
+    </p>
+  </div>
+
+  <div class="moth-phone-area">
+  <div class="moth-phone"><i class="mp-btn mp-b-up"></i><i class="mp-btn mp-b-down"></i><i class="mp-btn mp-b-power"></i><div class="mp-frame"><div class="mp-bezel"><div class="mp-screen"><div class="mp-cam"></div><div class="mp-status"><span>SKT</span><div class="mp-right"><div class="mp-wifi"></div><div class="mp-sig"></div><div class="mp-bat"><i></i><span>87%</span></div></div></div><div class="mp-clock">5:00</div><div class="mp-date">11월 9일 (일)</div><div class="mp-noti"><div class="mp-noti-icon"></div><div class="mp-noti-app">카카오톡</div><div class="mp-noti-time">지금</div><div class="mp-noti-title">메시지가 도착했습니다.</div></div><div class="mp-hint">화면을 밀어 잠금 해제</div><div class="mp-quick mp-q-l"></div><div class="mp-quick mp-q-r"></div><div class="mp-indicator"></div></div></div></div></div>
+  <p class="moth-sound">지잉… 지잉…</p>
+</div>
+
+  <div class="moth-narration">
+    <p>
+      시끄럽게 울리는 핸드폰을 구석으로 집어던지고
+      화장실에 갔다.
+    </p>
+
+    <p>
+      세수라도 한다면 이 불쾌함이 줄어들겠지.
+    </p>
+  </div>
+
+  <div class="moth-light-words"><span>가</span><span>볍</span><span>게</span></div>
+
+  <button id="moth-mirror-button"
+          class="moth-mirror-button"
+          type="button">
+    얼굴을 씻어내고 거울을 보았다.
+  </button>
+
+  <div id="moth-mirror-reveal"
+       class="moth-mirror-reveal"
+       hidden>
+
+    <div class="moth-mirror-frame">
+      <div class="moth-mirror-glass">
+        <img class="moth-mirror-image" src="{{IMG:mirror}}" alt="김이 서린 거울에 비친 젖은 머리의 인물">
+      </div>
+    </div>
+
+    <p class="moth-mirror-caption">
+      거울 속을 바라보았다.
+    </p>
+
+  </div>
+
+</div><div class="f5-story-next"><span class="f5-next">[[다음 이야기->100가지 이상을 아시나요]]</span></div><<done>>
+  <<run setup.initMothScene()>>
+<</done>>
+
+:: F5 : 같은 파일이 있습니다. [원본수정 S01] {"position":"825,125","size":"100,100"}
+<div class="f5i" id="f5i">
+<div class="f5i-glow" aria-hidden="true"></div>
+<div class="f5i-moth" aria-hidden="true"><svg viewBox="0 0 64 48" aria-hidden="true"><g class="f5i-wing f5i-wl"><path d="M32 24C22 6 4 4 2 14c-2 10 14 16 30 10z"/></g><g class="f5i-wing f5i-wr"><path d="M32 24C42 6 60 4 62 14c2 10-14 16-30 10z"/></g><path class="f5i-body" d="M32 14c2 0 3 3 3 8v14c0 4-1.500 8-3 8s-3-4-3-8V22c0-5 1-8 3-8z"/><path class="f5i-ant" d="M31 15c-3-5-6-7-9-8M33 15c3-5 6-7 9-8"/></svg></div>
+<p class="f5i-kicker f5i-r" style="--d:.1s">INTERACTIVE HYPERNARRATIVE<span>·</span>흔적의 도시</p>
+<h1 class="f5i-title f5i-r" style="--d:.3s" data-text="F5">F5</h1>
+<p class="f5i-sub f5i-r" style="--d:.8s">같은 파일이 있습니다.</p>
+<p class="f5i-tag f5i-r" style="--d:1.2s">새로고침해도 사라지지 않는 오류.</p>
+<div class="f5i-rule f5i-r" style="--d:1.5s" aria-hidden="true"></div>
+<div class="f5i-story">
+<p class="f5i-r" style="--d:1.9s">토요일 오전 5시.</p>
+<p class="f5i-r" style="--d:2.7s">반복되는 알림음과 이해할 수 없는 메시지.</p>
+<p class="f5i-r" style="--d:3.5s">익숙했던 일상에 균열이 생기기 시작한다.</p>
+</div>
+<p class="f5i-who f5i-r" style="--d:4.5s">아는 지인이 그랬다.</p>
+<p class="f5i-q f5i-r" style="--d:5.4s">“컴퓨터는 같은 파일이 있으면 꼭 물어봐. <span class="f5i-nb">어느 쪽을 남길 거냐고.”</span></p>
+<p class="f5i-after f5i-r" style="--d:7.4s">사람한테도 그런 질문이 있을 줄은, 그때도 몰랐다.</p>
+<div class="f5i-dialog f5i-r" style="--d:9s" role="group" aria-label="파일 충돌">
+<div class="f5i-bar"><span class="f5i-lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="f5i-bartitle">F5 · 파일 충돌</span></div>
+<div class="f5i-dbody">
+<p class="f5i-warn">같은 파일이 있습니다.</p>
+<p class="f5i-desc">대상 위치에 이미 같은 이름의 파일이 있습니다. 덮어쓰면 기존 파일은 사라집니다.</p>
+<div class="f5i-files" aria-hidden="true">
+<div class="f5i-file f5i-fa"><span class="f5i-ico"></span><b>LEEHYUN.jpg</b><em>크기 동일<br>수정한 날짜 동일</em></div>
+<div class="f5i-vs">=</div>
+<div class="f5i-file f5i-fb"><span class="f5i-ico"></span><b>LEEHYUN(1).jpg</b><em>크기 동일<br>수정한 날짜 동일</em></div>
+</div>
+<div class="f5-title-choices f5i-choices">[[눈을 뜬다.->계속되는 알람음]][[눈을 감는다.->눈을 감는다]]</div>
+<p class="f5i-sys">원본을 식별할 수 없습니다.</p>
+</div>
+</div>
+<div class="f5i-notice f5i-r" style="--d:9.8s">
+<p class="f5i-nt">이 작품은 하이퍼서사 작품입니다.</p>
+<ol>
+<li>〈F5 : 같은 파일이 있습니다.〉는 하이퍼서사 <a href="https://sites.google.com/view/cityoftracesla" target="_blank" rel="noopener">《흔적의 도시》</a> 세계관을 구성하는 작품 중 하나입니다.</li>
+<li>각 유닛은 독립적으로 존재하고 또한 하이퍼링크를 통해 연결되기도 합니다.</li>
+<li>유닛 상단의 (← 이전 이야기), 하단의 (다음 이야기 →)를 클릭하면 해당 유닛으로 이동합니다.</li>
+<li>이미지나 특정 문장을 클릭하면 하이퍼링크를 통해 이어지는 이야기(유닛)로 이동할 수 있습니다.</li>
+<li>유닛은 다양한 하이퍼링크로 설계되어 있어, 순서에 상관없이 자유로운 작품 감상이 가능합니다.</li>
+<li>이 작품은 PC 웹 버전에 최적화되어 있으며 창작 진행형 작품입니다.</li>
+</ol>
+<div class="f5i-copy"><span>스토리 텔러: 김민규, 임바다, 김경민, 문현준</span><img class="credit-cc" src="{{IMG:cc}}" alt="CC BY-NC-ND 라이선스"><p>본 저작물의 모든 권리는 김민규, 임바다, 김경민, 문현준에게 있습니다. (ⓒ 김민규, 임바다, 김경민, 문현준, 2026)</p></div>
+</div>
+</div><<done>><<run setup.initIntro(); setup.initUnitList()>><</done>>
+
+:: PassageHeader [재구성] {"position":"650,100","size":"100,100"}
+<div class="city-site-top"><div class="city-brand">하이퍼서사 <strong>〈F5 : 같은 파일이 있습니다.〉</strong></div><div class="city-top-right">PROJECT 08 · INTERACTIVE HYPERNARRATIVE</div></div><div class="city-banner"><img alt="기억의 흔적이 겹쳐지는 미래 도시 풍경" src="{{IMG:banner}}"><<if passage() isnot "F5 : 같은 파일이 있습니다." and not (setup.noHomeUnits || []).includes(passage())>><span class="f5-banner-home">[[인트로로 이동|F5 : 같은 파일이 있습니다.]]</span><</if>></div><<if passage() isnot "F5 : 같은 파일이 있습니다.">><div class="city-chapter-head"><h2><span id="f5-title"></span></h2></div><<done>><<run document.getElementById('f5-title') && (document.getElementById('f5-title').textContent = passage())>><</done>><</if>>
+
+:: 이67OA [노션추가 M03] {"position":"750,500","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->6rmo7KeQ]]</div>
+
+<div class="f5-added">
+
+  <div class="f5-chat-phone" id="f5-jia-phone">
+    <div class="f5-chat-header">
+      <span class="f5-chat-back">‹</span>
+      <span>지아</span>
+      <span class="f5-chat-menu">⋮</span>
+    </div>
+    <div id="f5-jia-messages" class="f5-chat-messages" aria-live="polite"></div>
+    <div class="f5-chat-bottom">
+      <span>＋</span>
+      <span class="f5-chat-input"></span>
+      <span>☰</span>
+    </div>
+  </div>
+
+  <button type="button" id="f5-jia-next" class="f5-chat-next">화면을 눌러 대화를 확인한다</button>
+  <p id="f5-jia-hint" class="f5-chat-hint">클릭하여 계속</p>
+
+  <div class="f5-story-next"><span id="f5-jia-continue" class="f5-next" hidden>[[다음 이야기->CONNECT]]</span></div>
+
+</div><<done>><<run setup.initJiaScene()>><</done>>
+
+:: 100가지 이상을 아시나요 [노션추가 보존분기 M04] {"position":"900,500","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->나방 발생]]</div>
+
+<div class="f5-added">
+
+<p>얼굴을 씻고 화장실을 나왔다.</p>
+
+<p>응? 잘못 봤나?</p>
+
+<div class="moth-mirror-frame f5-mirror-fade"><div class="moth-mirror-glass"><img class="moth-mirror-image" src="{{IMG:mirror}}" alt="거울에 비친 이현"></div></div>
+
+<p>나방이 있었던 거 같은데?</p>
+
+<p>상식적으로 집에 나방이 있을 리가 없지. 문을 닫고 방으로 돌아왔다.</p>
+
+<p>어라? 내가 이걸 언제 치웠더라.</p>
+
+<p>책상 위에 있던 텅 빈 과자봉지가 없어져있었다.</p>
+
+<p class="f5-buzz">우웅…</p>
+
+<p>또 뭐야?</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->CONNECT]]</span></div>
+
+</div>
+
+:: CONNECT [노션추가 M05] {"position":"825,625","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->NO ANSWER]]</div>
+
+<div class="f5-added">
+
+<p>한번 더 문자 메시지가 울렸다.</p>
+
+<p>이코스트?</p>
+
+<div class="f5-message-card"><b>2COst</b><p>dlgus akwwl?</p></div>
+
+<p>처음 보고, 들어본 적도 없는 계정한테서 온 메시지다.</p>
+
+<div class="f5-story-next f5-choices">[[답장한다.->ANSWER]][[무시한다.->NO ANSWER]]</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->ANSWER]]</span></div>
+
+</div>
+
+:: ANSWER [노션추가 M06] {"position":"750,750","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->CONNECT]]</div>
+
+<div class="f5-added">
+
+  <div class="f5-chat-phone" id="f5-answer-phone">
+    <div class="f5-chat-header">
+      <span class="f5-chat-back">‹</span>
+      <span>2COst</span>
+      <span class="f5-chat-menu">⋮</span>
+    </div>
+    <div id="f5-answer-messages" class="f5-chat-messages" aria-live="polite"></div>
+    <div class="f5-chat-bottom">
+      <span>＋</span>
+      <span class="f5-chat-input"></span>
+      <span>☰</span>
+    </div>
+  </div>
+
+  <div id="f5-answer-options" class="f5-chat-options"></div>
+
+  <div class="f5-story-next"><span id="f5-answer-continue" class="f5-next" hidden>[[다음 이야기->일상]]</span></div>
+
+</div><<done>><<run setup.initAnswerScene()>><</done>>
+
+:: 일상 [노션추가 M07] {"position":"750,875","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->ANSWER]]</div>
+
+<div class="f5-added">
+
+<p>이른 아침부터 이상한 일 투성이다.</p>
+
+<p>[[이상한 문자->CONNECT]]가 오질 않나. 또 [[이상한 일이 일어나지 않을까->100가지 이상을 아시나요]] 걱정이다.</p>
+
+<p>이럴 때는 평범한 걸 즐기는 게 좋다.</p>
+
+<div class="f5-store-photo"><div class="f5-photo" role="img" aria-label="GS25 편의점 내부"></div></div>
+
+<p>뭘 먹지.</p>
+
+<div class="f5-story-next f5-choices">[[왼쪽 과자->오리지널]][[오른쪽 과자->색 다른 것]]</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->강의]]</span></div>
+
+</div>
+
+:: 오리지널 [노션추가 M08] {"position":"650,1000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->일상]]</div>
+
+<div class="f5-added" id="f5-pickup">
+
+<p>오리지널이 오리지널인 이유는 있다.</p>
+
+<p>누가 뭐라해도 진짜니까 계속 있는거다.</p>
+
+<p>오리지널 과자를 들고 계산대로 향했다.</p>
+
+<div class="f5-earbud-fall" aria-hidden="true"><img src="{{IMG:earbud}}" alt=""></div>
+
+<p>이런.</p>
+
+<p><i>응? 내가 이어폰을 들고왔었나?</i></p>
+
+<p>하나는 여기있고... 나머지 하나는...</p>
+
+<button type="button" id="f5-earbud-btn" class="f5-earbud-btn" aria-label="떨어진 이어폰을 줍는다"><img src="{{IMG:earbud}}" alt=""></button>
+
+<div id="f5-pickup-after" hidden>
+
+<p>다 주웠다. 빨리 찾아서 다행이다.</p>
+
+<div class="f5-store-photo"><div class="f5-photo f5-photo-shelf" role="img" aria-label="딸기맛, 바삭맛 과자가 사라진 매대"></div></div>
+
+<p><button type="button" id="f5-look-btn" class="f5-inline-btn">주위를 둘러본다.</button></p>
+
+<div id="f5-look-stage" class="f5-pan-stage" hidden><div id="f5-look-img" class="f5-photo" role="img" aria-label="아무도 없는 편의점"></div></div>
+
+<p id="f5-who" hidden>[[아무도... 없는데?->OriGin@L?]]</p>
+
+</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->강의]]</span></div>
+
+</div><<done>><<run setup.initPickupScene()>><</done>>
+
+:: 색 다른 것 [노션추가 M09] {"position":"850,1000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->일상]]</div>
+
+<div class="f5-added" id="f5-pickup">
+
+<p>오리지널이 오리지널인 이유는 있다.</p>
+
+<p>하지만 다른 맛 과자가 있는 이유도 있지.</p>
+
+<p>딸기맛, 바삭맛 과자를 들고 계산대로 향했다.</p>
+
+<div class="f5-earbud-fall" aria-hidden="true"><img src="{{IMG:earbud}}" alt=""></div>
+
+<p>이런.</p>
+
+<p><i>응? 내가 이어폰을 들고왔었나?</i></p>
+
+<p>하나는 여기있고... 나머지 하나는...</p>
+
+<button type="button" id="f5-earbud-btn" class="f5-earbud-btn" aria-label="떨어진 이어폰을 줍는다"><img src="{{IMG:earbud}}" alt=""></button>
+
+<div id="f5-pickup-after" hidden>
+
+<p>다 주웠다. 빨리 찾아서 다행이다.</p>
+
+<div class="f5-store-photo"><div class="f5-photo f5-photo-shelf" role="img" aria-label="오리지널맛 과자가 사라진 매대"></div></div>
+
+<p><button type="button" id="f5-look-btn" class="f5-inline-btn">주위를 둘러본다.</button></p>
+
+<div id="f5-look-stage" class="f5-pan-stage" hidden><div id="f5-look-img" class="f5-photo" role="img" aria-label="아무도 없는 편의점"></div></div>
+
+<p id="f5-who" hidden>[[아무도... 없는데?->@nothEr?]]</p>
+
+</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->강의]]</span></div>
+
+</div><<done>><<run setup.initPickupScene()>><</done>>
+
+:: OriGin@L? [노션추가 M10] {"position":"650,1125","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->오리지널]]</div>
+
+<div class="f5-added">
+
+<div class="f5-scratch" id="f5-scratch"><div class="f5-scratch-text">
+<p>굳이 원본을 고집할 필요가 없다.</p>
+<p>뭐가 원본이고 뭐가 가짜인지는 무슨 기준인가?</p>
+<p>누군가 선택하지 않은 물건은 텅 빈 쓰레기인가?</p>
+</div><canvas class="f5-scratch-cover"></canvas><div class="f5-scratch-hint">손으로 긁어서 확인</div></div>
+
+<div class="f5-center"><button type="button" id="f5-reach" class="f5-chat-option" data-text="Don’t you think?" data-next="강의">과자에 손을 뻗는다.</button></div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->IF://EXIST]]</span></div>
+
+</div><<done>><<run setup.initScratch(); setup.initReach()>><</done>>
+/* Twine 화살표 표시용(화면에는 출력되지 않음): 과자에 손을 뻗는다 → 강의 */
+<<if false>>[[강의]]<</if>>
+
+:: @nothEr? [노션추가 M11] {"position":"850,1125","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->색 다른 것]]</div>
+
+<div class="f5-added">
+
+<div class="f5-scratch" id="f5-scratch"><div class="f5-scratch-text">
+<p>뭐가 진짜이고 뭐가 가짜인지.</p>
+<p>그건 누가 정하는걸까?</p>
+<p>깊게 생각하지 말자. 결국 선택은 한 개만 되니까.</p>
+</div><canvas class="f5-scratch-cover"></canvas><div class="f5-scratch-hint">손으로 긁어서 확인</div></div>
+
+<div class="f5-center"><button type="button" id="f5-reach" class="f5-chat-option" data-text="Am I wrong?" data-next="강의">과자에 손을 뻗는다.</button></div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->IF://EXIST]]</span></div>
+
+</div><<done>><<run setup.initScratch(); setup.initReach()>><</done>>
+/* Twine 화살표 표시용(화면에는 출력되지 않음): 과자에 손을 뻗는다 → 강의 */
+<<if false>>[[강의]]<</if>>
+
+:: 강의 [노션추가 M12] {"position":"750,1250","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->일상]]</div>
+
+<div class="f5-added">
+
+<div class="f5-store-photo"><img src="{{IMG:lecture}}" alt="철학과 교수님의 강의 장면"></div>
+
+<p>전공이라 안 들을 수도 없고. 지루해 죽겠다.</p>
+
+<p>“테세우스의 배의 역설. 지난 강의 때 얘기해줬지?”</p>
+
+<div class="f5-textbook">[img[{{IMG:textbook}}][테세우스의 배]]</div>
+
+<p>“그거에 대한 자신의 생각을 A4 용지 2장 분량에 적어서 다음주까지 제출하는게 과제야.”</p>
+
+<p>‘...많다.’</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->기억]]</span></div>
+
+</div>
+/* Twine 화살표 표시용(화면에는 출력되지 않음): 교재 이미지를 누르면 테세우스의 배 */
+<<if false>>[[테세우스의 배]]<</if>>
+
+:: 테세우스의 배 [노션추가 M13] {"position":"650,1375","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->강의]]</div>
+
+<div class="f5-added">
+
+<div class="f5-theory"><img src="{{IMG:theory}}" alt="테세우스의 배 이론 설명: 1. 이야기의 기원, 2. 핵심 철학적 질문"></div>
+
+<div class="f5-sr-only">
+
+<h3>1. 이야기의 기원</h3>
+
+<p>고대 그리스의 역사가 플루타르코스의 기록에 따르면, 아테네의 영웅 테세우스가 크레타 섬에서 영웅적으로 생활할 때 타고 온 30개의 노가 달린 배가 있었습니다. 아테네 시민들은 이 배를 기념하기 위해 보존했는데, 오랜 세월이 지나면서 낡은 나무판자가 썩거나 닳았습니다.</p>
+
+<p>시민들은 낡은 부품을 하나씩 떼어내고 그 자리에 새로운 나무판자로 갈아 끼우기 시작했습니다. 세월이 흘러 마침내 배의 모든 부품이 단 하나도 남김없이 새것으로 교체되었습니다.</p>
+
+<h3>2. 핵심 철학적 질문</h3>
+
+<p>여기서 두 가지 극단적인 의문이 생깁니다.</p>
+
+<ol>
+<li>동일성 유지론: 부품이 모두 바뀌었어도 배를 수리하는 과정이 연속적으로 이루어졌고 원래의 형태와 용도를 유지하고 있으므로, 여전히 '원래의 테세우스의 배'라고 볼 수 있다.</li>
+<li>동일성 상실론: 원본을 이루던 물리적 조각이 단 하나도 남아있지 않다면, 그것은 과거의 배와는 이름만 같은 '완전히 다른 배'가 된 것이다.</li>
+</ol>
+
+</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->기억]]</span></div>
+
+</div>
+
+:: NO ANSWER [노션추가 M14] {"position":"900,750","size":"100,100"}
+<div id="f5-noanswer" class="f5-noanswer">
+  <div id="f5-noanswer-line" class="f5-noanswer-line" aria-live="polite"></div>
+  <div id="f5-noanswer-end" class="f5-noanswer-logo" hidden>F5</div>
+</div>
+
+<<done>><<run setup.initNoAnswer()>><</done>>
+/* 자동 이동은 setup.initNoAnswer()가 Engine.play("계속되는 알람음")으로 처리한다. 아래 줄은 Twine 화살표 표시용이며 화면에는 출력되지 않는다. */
+<<if false>>[[계속되는 알람음]]<</if>>
+
+:: PassageFooter [재구성] {"position":"650,225","size":"100,100"}
+<<if passage() isnot "F5 : 같은 파일이 있습니다.">><<if tags().includes("임바다분기")>><<set _who to "임바다">><<elseif tags().includes("문현준")>><<set _who to "문현준">><<elseif tags().includes("김경민")>><<set _who to "김경민">><<else>><<set _who to "김민규">><</if>><div class="city-credits"><div class="credit-teller"><span>스토리 텔러</span><strong>_who</strong></div><img class="credit-cc" src="{{IMG:cc}}" alt="CC BY-NC-ND 라이선스"><div class="credit-team">본 저작물의 모든 권리는 _who에게 있습니다. (ⓒ _who, 2026)</div></div><</if>>
+
+:: 기억 [대본반영 M15] {"position":"750,1500","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->IF://EXIST]]</div>
+
+<div class="f5-added f5-memory">
+
+<p><i>뭐가 됐든 사전 준비는 필요한 법이다.</i></p>
+
+<p><i>준비도 제대로 되지 않은 녀석을 불렀다.</i></p>
+
+<p>“야. 이현. 급하게 불러서 나왔는데 왜 불렀어? 어제 늦게 자서 피곤한데.”</p>
+
+<p><i>현준은 제대로 씻지도 않았나 눈꼽이 가득했다.</i></p>
+
+<p><i><span class="f5-shake">더러워라.</span></i></p>
+
+<p><i>차라리 그 녀석을 기다릴걸 그랬다.</i></p>
+
+<p>“너 테세우스의 배라고 알아?”</p>
+
+<p><i>현준은 꾸벅꾸벅 졸면서도 확실하게 고개를 끄덕였다</i></p>
+
+<p>“어떻게 생각해?”</p>
+
+<p><i>현준은 자신의 커피를 쪽쪽 빨아먹고 대답했다. 웩. 저 쓰기만 한 걸 왜 좋아하는걸까.</i></p>
+
+<p>“아마….”</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->차이]]</span></div>
+
+</div>
+
+:: 차이 [대본반영 M16] {"position":"750,1650","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->강의]]</div>
+
+<div class="f5-added">
+
+<p><span class="f5-buzz">[우웅!]</span></p>
+
+<p>저녁에 사 온 아메리카노에 꽂은 빨대를 빨아가며 졸음을 조금씩 쳐냈다.</p>
+
+<p>“<span class="f5-shake">후우.</span>”</p>
+
+<p>카페인이 들어가니까 좀 낫다.</p>
+
+<p>마음 같아서는 나중에 하고 싶지만 분량이 분량이니 조금이라도 더 작성해놓아야 한다.</p>
+
+<p>[[걔->이67OA]]한테 얘기를 좀 들어서 도움이 되긴했다.</p>
+
+<p><span class="f5-buzz">[우웅!]</span></p>
+
+<p>아까부터 자꾸 시끄럽게...</p>
+
+<div class="f5-story-next f5-choices">[[핸드폰으로 확인한다.->연결]][[무시하고 마저 작성한다.->UnConnect]]</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->UnConnect]]</span></div>
+
+</div>
+
+:: 연결 [대본반영 M17] {"position":"1000,1650","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->Back Do]]</div>
+
+<div class="f5-added">
+
+  <div id="f5-flow" data-flow="yeongyeol">
+
+  <div class="f5-chat-phone" id="f5-flow-phone">
+    <div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>2COst</span><span class="f5-chat-menu">⋮</span></div>
+    <div id="f5-flow-messages" class="f5-chat-messages" aria-live="polite"></div>
+    <div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div>
+  </div>
+
+  <div id="f5-flow-options" class="f5-chat-options"></div>
+
+  <div id="f5-flow-done" hidden>
+    <div class="f5-story-next f5-choices">[[계속 추궁한다.->archive]][[박현준한테 연락한다.->UnConnect]]</div>
+    <div class="f5-story-next"><span class="f5-next">[[다음 이야기->archive]]</span></div>
+  </div>
+
+  </div>
+
+</div><<done>><<run setup.initFlow()>><</done>>
+
+:: UnConnect [대본반영 M18] {"position":"750,1800","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->테세우스의 배]]</div>
+
+<div class="f5-added">
+
+<p>휴대폰으로 손을 뻗었을 때, 문자는 멈췄다. 하지만 이내</p>
+
+<p><span class="f5-buzz">[우웅!]</span></p>
+
+<p>그래. 내가 졌다.</p>
+
+<div id="f5-flow" data-flow="unconnect" data-defer="1">
+
+  <button type="button" id="f5-flip-btn" class="f5-flip-btn" aria-label="뒤집힌 휴대폰을 돌려 본다">
+    <div class="f5-chat-phone f5-flipped" id="f5-flow-phone">
+      <div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>지아</span><span class="f5-chat-menu">⋮</span></div>
+      <div id="f5-flow-messages" class="f5-chat-messages" aria-live="polite"></div>
+      <div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div>
+    </div>
+  </button>
+  <p id="f5-flip-hint" class="f5-chat-hint">뒤집힌 휴대폰을 누른다</p>
+
+  <div id="f5-flow-options" class="f5-chat-options"></div>
+
+  <div id="f5-flow-done" hidden>
+    <div class="f5-story-next"><span class="f5-next">[[다음 이야기->True Color?]]</span></div>
+  </div>
+
+</div>
+
+</div><<done>><<run setup.initFlow()>><</done>>
+
+:: Back Do [대본반영 M19] {"position":"1000,1500","size":"100,100"}
+<div id="f5-typeseq" class="f5-noanswer" data-seq="backdo">
+  <div id="f5-typeseq-line" class="f5-noanswer-line" aria-live="polite"></div>
+  <div id="f5-typeseq-end" class="f5-noanswer-logo" hidden>F5</div>
+</div>
+
+<<done>><<run setup.initTypeSeq()>><</done>>
+/* 자동 이동은 JS가 처리(GIF 출력 1초 후 일상). 아래 줄은 Twine 화살표 표시용이며 화면에는 출력되지 않는다. */
+<<if false>>[[일상]]<</if>>
+
+:: archive [대본반영 M20] {"position":"1000,1800","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->차이]]</div>
+
+<div class="f5-added f5-archive">
+
+  <div id="f5-pw-gate" class="f5-pw-gate">
+    <p>비밀번호를 입력하세요.</p>
+    <form id="f5-pw-form" autocomplete="off">
+      <input id="f5-pw-input" type="text" maxlength="12" autocomplete="off" spellcheck="false" aria-label="비밀번호">
+      <button type="submit" class="f5-chat-option">입력</button>
+    </form>
+    <p id="f5-pw-msg" class="f5-pw-msg" aria-live="polite"></p>
+  </div>
+
+  <div id="f5-archive-body" hidden>
+
+    <div class="wk">
+
+    <div class="wk-bar">
+      <span class="wk-logo">메모리움 아카이브</span>
+      <form class="wk-search" id="wk-search" role="search" autocomplete="off"><input type="search" id="wk-q" placeholder="문서 검색" aria-label="문서 검색"></form>
+    </div>
+
+    <p class="f5-shake f5-welcome wk-welcome">환영합니다. {접속자 이름}님.</p>
+
+    <div id="f5-doc-list" class="f5-doc-list wk-cards">
+      <button type="button" class="wk-card" data-doc="memorium"><span class="wk-card-name">메모리움</span></button>
+      <button type="button" class="wk-card" data-doc="lima"><span class="wk-card-name">리마</span></button>
+      <button type="button" class="wk-card" data-doc="luca"><span class="wk-card-name">루카</span></button>
+      <button type="button" class="wk-card" data-doc="moth"><span class="wk-card-name">MOTH</span></button>
+      <p class="wk-none" id="wk-none" hidden>일치하는 문서가 없습니다.</p>
+    </div>
+
+    <div id="f5-doc-view" class="f5-doc-view wk-view" hidden role="dialog" aria-modal="false" aria-labelledby="wk-title">
+      <button type="button" id="f5-doc-close" class="f5-doc-close" aria-label="닫기">✕</button>
+      <aside class="wk-side">
+        <p class="wk-crumb">아카이브 › <span id="wk-crumb"></span></p>
+        <h3 id="wk-title" class="wk-title"></h3>
+        <p class="wk-badge">열람 전용</p>
+        <nav class="wk-nav" id="wk-nav" aria-label="문서 목록"></nav>
+      </aside>
+      <div class="wk-article" id="wk-article">
+
+      <section data-doc="memorium" hidden>
+        <h3>메모리움</h3>
+        <p>메모리움은 루카 버트렘이 구축한 거대한 기억의 아카이브이다. 사건, 인간, 감정, 장소, 감각, 언어, 관계 등의 흔적이 연결되어 하나의 기억망을 형성한다.</p>
+        <p>현재의 메모리움은 완성된 저장소가 아니라 붕괴한 기억의 폐허이다. 잔존 데이터, 삭제된 기록, 오류, 파편적 기억이 서로 뒤섞여 있다.</p>
+      </section>
+
+      <section data-doc="lima" hidden>
+        <h3>리마</h3>
+        <p>메모리움 붕괴 이후 폐허의 깊은 침묵에서 출현한 존재. 이름을 리마로 명명. 외부의 손에 의해 완성된 시스템보다는 자연 발화한 불꽃같은 존재로 보인다.</p>
+        <p>이것은 장소이면서, 존재. 시스템이면서 새로운 서사의 가능성. 메모리움이 ‘기억의 저장’이라면 리마는 ‘기억의 생성과 재구성’으로 넘어가는 단계.</p>
+      </section>
+
+      <section data-doc="luca" hidden>
+        <h3>루카</h3>
+        <p>루카는 BERT의 직접적인 후손이 아니다. 메모리움 붕괴 과정에서 남은 코드, 구조, 음성적 패턴, 해석 알고리즘의 잔향이 인간의 삶 속으로 스며들면서 루카에게 새로운 형태로 나타난다.</p>
+        <p>루카는 기계지능에서 기억, 아카이브, 인간, 새로운 존재로 이어지는 ‘기억의 계보’를 잇는 인물이며, 사람들은 그를 메모리움의 설계자 혹은 축조자로 부른다.</p>
+      </section>
+
+      <section data-doc="moth" hidden>
+        <h3>MOTH</h3>
+        <p>MOTH : Misplaced O rigin T race H azard. 임시로 해당 현상을 일명 MOTH로 명명. 메모리움 붕괴 후, 리마가 형성되면서 동반된 현상으로 보임. 현재 조사 중에 있으며 아직까지는 사람이 다른 사람으로 대체되는 듯한 현상만 발견됨. 해당 현상을 겪은 인물들은 특정 시점을 기준으로 원본과 다른 기억을 가지고 있음.</p>
+        <p>추가 1. 인생을 바꿀법한 선택지에서 하지 않은 다른 선택을 했다는 가정 하에 일리가 있는 가치관과 신념을 가진 것 같음. MH-003과 MH-012, MH-037에서 이런 특징이 매우 직관적으로 확인됨.</p>
+        <p>이상현상 추가 발견됨. 같은 외형의 개체가 둘이 돌아다니는 현상이 목격됨. 한 쪽은 반대 개체의 존재를 눈치채지 못하였으며 반대로 새로 추가된 개체는 원본 개체를 삭제하려는 듯 지속적인 움직임을 보이는 중. 가끔 사소한 선택지도 현실에 반영되는 것으로 보임.</p>
+        <p>현재 해당 현상이 발견된 개체명 : 이현</p>
+      </section>
+      </div>
+    </div>
+
+    </div>
+
+    <div class="f5-story-next"><span class="f5-next">[[다음 이야기->차이]]</span></div>
+
+  </div>
+
+</div><<done>><<run setup.initArchive()>><</done>>
+
+:: True Color? [대본반영 M21] {"position":"750,1950","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->UnConnect]]</div>
+
+<div class="f5-added" id="f5-tc">
+
+<p>지아가 부른 곳은 아무도 없는 공원이었다.</p>
+
+<div class="f5-photo-img"><img src="{{IMG:park}}" alt="아무도 없는 밤의 공원, 젖은 보도와 아치형 가로등"></div>
+
+<p><button type="button" id="f5-tc-look" class="f5-inline-btn">주위를 둘러본다.</button></p>
+
+<div id="f5-tc-a" hidden>
+
+<p>어디있지?</p>
+
+<p>“야. 이현.”</p>
+
+<p>지아가 뒤에서 내 어깨를 툭 쳤다.</p>
+
+<p>“그래서 하고 싶은 말이 뭔데.”</p>
+
+<p>몇 번이고 입을 벌렸다 닫았다를 반복하는 지아. 하지만 이내 생각을 입 밖으로 꺼냈다.</p>
+
+<p>“우리가 서로 알게된 게 언제였더라?”</p>
+
+<p><button type="button" id="f5-tc-forget" class="f5-inline-btn">기억나지 않는다.</button></p>
+
+</div>
+
+<div id="f5-tc-b" hidden>
+
+<p>“...빨리 얘기해야겠다.”</p>
+
+<p>지아는 몇 걸음 내 앞으로 빨리 걸어가고 막아서듯 뒤를 돌아섰다.</p>
+
+<p>“진짜 예전부터 하려던 일이 있었는데 말이야. 요즘 자꾸 고민이 되더라고.”</p>
+
+<p>“뭐가?”</p>
+
+<p>“이걸 해야하나, 말아야 하나. 넌 어떻게 생각해?”</p>
+
+<div class="f5-choice-col">[[나라면 계속할거다.->먹이감]][[계속 하지 않을 거다.->생각]]</div>
+
+</div>
+
+<div class="f5-story-next"><span id="f5-tc-next" class="f5-next" hidden>[[다음 이야기->생각]]</span></div>
+
+</div><<done>><<run setup.initTrueColor()>><</done>>
+
+:: 먹이감 [대본반영 M22] {"position":"600,2100","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->True Color?]]</div>
+
+<div class="f5-added">
+
+<p>“나라면 계속할거야.”</p>
+
+<p>짜증나게 게속 머리가 지끈거리지만 말을 이었다.</p>
+
+<p>“그걸 계속 하려했다는건 그만큼 그 행동에 진심이었다는 거잖아?”</p>
+
+<p>그렇지 않았다면 진작 포기했을거다.</p>
+
+<p>“지금 드는 순간적인 생각 때문에 그걸 포기하는건 바보짓이 아닐까?”</p>
+
+<p>“…….”</p>
+
+<p>지아는 아무 말도 없이 날 쭉 바라봤다. 전봇대에 비친 눈이 묘하게 촉촉해보였다.</p>
+
+<p>“그렇구나.”</p>
+
+<p>갑자기 하늘을 바라봤다.</p>
+
+<p>“응. 네 말이 맞아.”</p>
+
+<p>“할건 해야지.”라며 짧게 중얼거린 지아는 저 멀리 사라져갔다.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->귀가]]</span></div>
+
+</div>
+
+:: 귀가 [대본반영 M23] {"position":"600,2250","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->먹이감]]</div>
+
+<div class="f5-added f5-gwiga" id="f5-gwiga">
+
+<div class="f5-eye-bg" aria-hidden="true"></div>
+
+<p>집 가는 길이 원래 이렇게 멀었나.</p>
+
+<p>이상하게 몸도 피곤한 거 같고...</p>
+
+<p>응?</p>
+
+<p><button type="button" id="f5-gwiga-stop" class="f5-inline-btn">잠시 멈춰선다.</button></p>
+
+<div id="f5-gwiga-after" hidden>
+
+<p>머리가 지끈지끈 거리네.</p>
+
+<div class="f5-photo-img"><img src="{{IMG:moth_lamp}}" alt="나방이 잔뜩 붙어 있는 밤의 전봇대"></div>
+
+<p>어?</p>
+
+<p>한 마리가 날아들7JeI64uk</p>
+
+<p>7JmcIOuCtOqwgCDtlZjrgpgg642UIOyVnuyXkCDsnojripTqsbDslbw/</p>
+
+<div class="f5-scratch f5-upright" id="f5-scratch"><div class="f5-scratch-text"><p>드디어 끝났다</p></div><canvas class="f5-scratch-cover"></canvas><div class="f5-scratch-hint">손으로 긁어서 확인</div></div>
+
+</div>
+
+<div class="f5-story-next"><span id="f5-gwiga-next" class="f5-next" hidden>[[다음 이야기->이걸로 할까]]</span></div>
+
+</div><<done>><<run setup.initGwiga()>><</done>>
+
+:: 이걸로 할까 [대본반영 M24] {"position":"600,2400","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->귀가]]</div>
+
+<div class="f5-added f5-typein-box" id="f5-yg">
+
+<p class="f5-tw">정말 재미없는 이야기네. 운 좋게 다 빗겨간 줄 알았는데. 이걸 좋아하는 사람도 있을 법하지만.</p>
+
+<p class="f5-tw">[[마지막 부분을 다시 볼까?->귀가]]</p>
+
+<p class="f5-tw">아니면 그냥 이대로 갈까.</p>
+
+<p class="f5-tw">또 [[다른 걸 선택->True Color?]]했다면 좀 달랐으려나?</p>
+
+<p class="f5-tw">더 기대해봐도 되려나?</p>
+
+<p class="f5-tw">[[이대로 갈까? 아니면...->계속되는 알람음]]</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->계속되는 알람음]]</span></div>
+
+</div><<done>><<run setup.initTypeIn()>><</done>>
+
+:: 생각 [대본반영 M25] {"position":"900,2100","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->True Color?]]</div>
+
+<div class="f5-added">
+
+<p>“나라면 그만할거야.”</p>
+
+<p>지아의 눈이 살짝 커졌다.</p>
+
+<p>“지금의 너란게 과거의 너도 포함된 거 잖아?”</p>
+
+<p>쉬지 않고 말을 이었다.</p>
+
+<p>“지금까지 하려 했던 일을 그만둘까 고민한다는 건, 바꿔말하면 네가 조금씩 그게 잘못됐다고 생각한 결과 아닐까?”</p>
+
+<p>지아는 내 말을 끝까지 듣고 뒤를 돌아 고개를 들어 먼 곳을 바라봤다. 얼굴이 보이지 않았지만 그 모습이 꽤나 시원해보였다.</p>
+
+<p>“…듣고 보니 그렇네. 나 가볼게.”</p>
+
+<p>가벼운 발걸음으로 토끼마냥 깡충깡충 뛰어가던 지아는 갑자기 멈춰서 날 바라봤다.</p>
+
+<p>“아. 저쪽 길을 벌레 많더라. 다른 길로 가봐.”</p>
+
+<p>뭐가 만족스러운지 씨익 웃었다.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->패러독스]]</span></div>
+
+</div>
+
+:: 패러독스 [대본반영 M26] {"position":"900,2250","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->생각]]</div>
+
+<div class="f5-added">
+
+<p>집에 돌아와 씻고 나왔다. 10분 좀 넘었으려나. 기다렸다는 듯, 핸드폰이 울렸다.</p>
+
+<p>지아였다.</p>
+
+<div id="f5-flow" data-flow="paradox">
+  <img id="f5-flow-photo" src="{{IMG:street_walk}}" alt="" hidden>
+
+  <div class="f5-chat-phone" id="f5-flow-phone">
+    <div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>지아</span><span class="f5-chat-menu">⋮</span></div>
+    <div id="f5-flow-messages" class="f5-chat-messages" aria-live="polite"></div>
+    <div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div>
+  </div>
+
+  <div id="f5-flow-options" class="f5-chat-options"></div>
+
+  <div id="f5-flow-done" hidden>
+    <p>초대는 계속 거절되었다.</p>
+    <div class="f5-story-next"><span class="f5-next">[[다음 이야기->장?난]]</span></div>
+  </div>
+
+</div>
+
+</div><<done>><<run setup.initFlow()>><</done>>
+
+:: 장?난 [대본반영 M27] {"position":"900,2400","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->패러독스]]</div>
+
+<div class="f5-added" id="f5-jn">
+
+<p>이전부터 확실히 [[이상한 일->일상]]이 있었다.</p>
+
+<p>기분탓이리라. 쭉 그렇게 생각했다.</p>
+
+<p>다시 한번 [[휴대폰을 확인->패러독스]]했다.</p>
+
+<p>익숙한 뒷모습. 어딘지 모를 리가 없는 장소.</p>
+
+<p>틀림없이 나였다.</p>
+
+<p>나였다고.</p>
+
+<p>장난이다. 응. 장난이다. 요즘 AI가 발전해서 저런 사진 만드는 건 일도 아니다.</p>
+
+<p><button type="button" id="f5-jn-call" class="f5-inline-btn">지아한테 전화하기.</button></p>
+
+<div id="f5-jn-after" hidden>
+
+<p class="f5-shake">좀 받으란 말이야!</p>
+
+<p>지아가 받지 않아, 다시 하려던 그때 갑자기 전화가 왔다.</p>
+
+<div class="f5-photo-img f5-photo-tall"><img src="{{IMG:call_blocked}}" alt="발신자 표시 제한 수신 전화"></div>
+
+<p>전화를…</p>
+
+<div class="f5-story-next f5-choices">[[받는다.->수신]]<button type="button" id="f5-jn-refuse" class="f5-inline-btn">받지 않는다.</button></div>
+
+<p id="f5-jn-no" class="f5-green" hidden>안돼.</p>
+
+</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->수신]]</span></div>
+
+</div><<done>><<run setup.initJangnan()>><</done>>
+/* Twine 화살표 표시용(화면에는 출력되지 않음): 받지 않는다 → 장?난(자기 자신) */
+<<if false>>[[장?난]]<</if>>
+
+:: 수신 [대본반영 M28] {"position":"900,2550","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->장?난]]</div>
+
+<div class="f5-added" id="f5-su">
+
+<p><button type="button" id="f5-su-start" class="f5-chat-option">여, 여보세요?</button></p>
+
+<div id="f5-su-line" class="f5-su-line" aria-live="polite"></div>
+
+<div id="f5-su-after" hidden>
+
+<p>……</p>
+
+<p>‘끊은 것 같다.’</p>
+
+<p><button type="button" id="f5-su-replay" class="f5-inline-btn">녹음 듣기.</button></p>
+
+</div>
+
+<div class="f5-story-next"><span id="f5-su-next" class="f5-next" hidden>[[다음 이야기->Who?]]</span></div>
+
+</div><<done>><<run setup.initSusin()>><</done>>
+/* Twine 화살표 표시용(화면에는 출력되지 않음): 그날 그곳 → trauma */
+<<if false>>[[trauma]]<</if>>
+
+:: trauma [대본반영 M29] {"position":"900,2700","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->수신]]</div>
+
+<div class="f5-added">
+
+<p>사람은 타인을 죽을 때까지 이해하지 못한다.<br>두 사람이 다 슬픔이라는 감정을 느꼈다고 생각하더라도, 그게 진짜 같은 감정일까?</p>
+
+<p>만약 조금이라도 더 적극적이었으면.<br>내가 좀 더 지아의 동생한테 친절했으면.<br>그때 내가 아무 생각 없이 말이라도 걸었다면.</p>
+
+<p>뭐가 좀 달랐을까.</p>
+
+<p>만약.</p>
+
+<p>친절했던 가능성이 있다면.</p>
+
+<p>뭐가 좀 달랐을까?</p>
+
+<div class="f5-photo-img"><img src="{{IMG:trauma_bunny}}" alt="천장에 매달린 토끼 인형 그림"></div>
+
+/* 다음이야기 – 민규님 확인: 도플갱어 시점 초기(IF://EXIST)로 연결 */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->IF://EXIST]]</span></div>
+
+</div>
+
+:: 눈을 감는다 [임바다분기 대본반영 B01] {"position":"150,250","size":"100,100"}
+<<set $b_night to "", $b_jia to "", $b_cafe to "", $b_climax to "">>
+<div class="f5-prev-top">[[이전 이야기->F5 : 같은 파일이 있습니다.]]</div>
+
+<div class="f5-added f5-bada bd-dark" id="f5-bd">
+
+<p>눈을 감았다.</p>
+
+<p><span class="bd-tremble">지잉… 지잉…</span></p>
+
+<p>또야. 휴대폰이 또 울리기 전에 잠들고 싶었다. 어젯밤엔 제대로 자지도 못했다. 지아랑 통화 끝내고도 한참 천장만 쳐다봤다.</p>
+
+<p>지아는 같은 과 동기다. 과제 얘기 아니면 연락할 일도 별로 없었다.</p>
+
+<p>근데 사흘째 답장이 없었다. 별거 아닐 수도 있는데 자꾸 신경 쓰였다. 귀찮게시리.</p>
+
+<p>밤 열한 시 사십팔 분. 이 시간에 전화하면 진상인가. 한참 망설였다. 그래도 걸었다.</p>
+
+<p>“할 얘기 있어.”</p>
+
+<p>지아는 그렇게 말했다. 아침 여섯 시, 학교 정문. 뭔 얘기길래 그 시간에 보자는 건지.</p>
+
+<p>“내일 꼭 나와.”</p>
+
+<p>알겠다고 했다. 분명히.</p>
+
+<p>머리맡에서 휴대폰이 짧게 울렸다. 눈은 안 뜨고 손만 뻗었는데, 책상 밑에 떨어진 종이가 손끝에 걸렸다. 어젯밤에 내가 적어 둔 메모였다.</p>
+
+<p><span class="bd-tremble">지잉…</span></p>
+
+<p>아, 진짜. 뭐부터 보지.</p>
+
+<div class="f5-story-next f5-choices ">[[휴대폰을 확인한다.->통화 기록]][[메모를 확인한다.->접힌 종이]]</div><div class="f5-story-next"><span class="f5-next">[[다음 이야기->통화 기록]]</span></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 통화 기록 [임바다분기 대본반영 B02] {"position":"50,400","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->눈을 감는다]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>오전 5시 3분.</p>
+
+<p>배터리 경고에 안 읽은 알림 몇 개가 전부였다. 지아한테 온 건 없었다. 마지막 대화는 사흘 전, 과제 얘기가 끝이었다.</p>
+
+<p>뭐야. 어젯밤에 통화했는데.</p>
+
+<p>통화 목록을 열었다.</p>
+
+<div class="bd-log" aria-label="통화 목록 화면(금요일 칸이 비어 있다)"><div class="bd-log-in">
+<h4>최근 통화</h4>
+<h4>금요일</h4><div class="bd-log-empty">—</div>
+<h4>목요일</h4><div class="bd-log-row bd-jia"><span>통화</span><i></i></div><div class="bd-log-row"><span>통화</span><i></i></div>
+<h4>수요일</h4><div class="bd-log-row"><span>통화</span><i></i></div><div class="bd-log-row"><span>통화</span><i></i></div>
+</div></div>
+
+<p>금요일 오후 11시 48분. 그 시간은 확실히 기억나는데, 목록엔 아무것도 없었다.</p>
+
+<p>올렸다 내렸다, 껐다 켜기까지 했다. 그대로였다. 목요일 통화는 있고 금요일 밤만 텅 비어 있었다.</p>
+
+<p>이상한 건 내가 아니라 휴대폰이겠지. 업데이트하고 나서 맨날 이 모양이다.</p>
+
+<p>지아 연락처를 눌렀다가 멈췄다. 이 새벽에 또 깨우긴 좀 미안했다.</p>
+
+<p>근데 이상하게 통화 끝나기 직전 말밖에 기억이 안 났다.</p>
+
+<p>“내일 꼭 나와.”</p>
+
+<p>그 앞엔 무슨 얘길 했더라.</p>
+
+<div class="f5-story-next f5-choices ">[[그래도 지아한테 물어본다.->지아의 대답]][[어젯밤 통화를 떠올린다.->어젯밤의 문장]]</div><div class="f5-story-next"><span class="f5-next">[[다음 이야기->지아의 대답]]</span></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 접힌 종이 [임바다분기 대본반영 B03] {"position":"250,400","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->눈을 감는다]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>책상 밑에서 종이를 꺼냈다. 줄 공책에서 뜯은 한 장. 내 글씨였다.</p>
+
+<div class="bd-paper" role="button" tabindex="0" aria-label="접힌 종이. 누르면 뒤집힌다"><div class="a">토요일 오전 6시.<br>학교 정문.<br>늦지 말 것.</div><div class="b">“무슨 얘긴데?”</div></div>
+
+<p class="bd-paper-hint">종이를 누르면 뒤집힌다</p>
+
+<p>책상 위 공책에 대 보니 뜯긴 자리가 딱 맞았다.</p>
+
+<p>뒤집어 보니 작은 글씨가 하나 더 있었다.</p>
+
+<p>“무슨 얘긴데?”</p>
+
+<p>물어봤는데 지아는 만나서 말한다고만 했다. 나도 더 안 물었다.</p>
+
+<p>더 물어볼걸.</p>
+
+<p>메모를 주머니에 넣었다. 여섯 시까지 한 시간도 안 남았다.</p>
+
+<div class="f5-story-next f5-choices ">[[어젯밤 통화를 떠올린다.->어젯밤의 문장]][[지아한테 먼저 물어본다.->지아의 대답]]</div><div class="f5-story-next"><span class="f5-next">[[다음 이야기->어젯밤의 문장]]</span></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 어젯밤의 문장 [임바다분기 대본반영 B04] {"position":"150,550","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->통화 기록]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>공책에 기억나는 대로 적기 시작했다.</p>
+
+<p>처음엔 내가 걸었는지 지아가 걸었는지도 헷갈렸다. 눈을 감으니까 어두운 방이랑, 손에 쥔 휴대폰이 떠올랐다.</p>
+
+<p>통화 버튼 위에서 손가락이 멈춰 있었다. 자고 있으면 어떡하지. 그냥 내일 할까.</p>
+
+<div class="bd-call bd-swipe"><div class="bd-call-name">지아</div><div class="bd-call-sub">오후 11:48</div><div class="bd-r bd-choice bd-callbtns" data-g="0" data-s="1" data-d="200" data-vanish="1"><button type="button" class="bd-go" aria-label="전화를 건다" title="전화를 건다" data-set="b_night=call"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></button><button type="button" class="bd-later" aria-label="화면 끄기" title="화면 끄기" data-set="b_night=later"> </button></div><div class="bd-gesture" aria-hidden="true"></div></div>
+
+<p class="bd-r " data-g="1" data-s="2" data-d="1400" data-if="b_night=later">아니. 그날 나는 걸었다.</p>
+
+<i class="bd-r" style="display:none" data-g="1" data-s="3" data-d="800" data-sub="발신 중…"></i>
+
+<i class="bd-r" style="display:none" data-g="1" data-s="4" data-d="1300" data-sub="뚜르… 뚜르…"></i>
+
+<p class="bd-r " data-g="1" data-s="5" data-d="900">오후 11시 48분. 연결음이 두 번 울렸다.</p>
+
+<i class="bd-r" style="display:none" data-g="1" data-s="6" data-d="600" data-sub="통화 중"></i>
+
+<p class="bd-r " data-g="1" data-s="7" data-d="1000">“여보세요?”</p>
+
+<p class="bd-r " data-g="1" data-s="8">지아 목소리는 작았다.</p>
+
+<p class="bd-r " data-g="1" data-s="9">“너 요즘 왜 답장 안 해.”</p>
+
+<p class="bd-r " data-g="1" data-s="10">“…좀 바빴어.”</p>
+
+<div class="bd-r bd-note-ring bd-center" data-g="1" data-s="11" data-d="500" data-hide="1800">통화 대기</div>
+
+<p class="bd-r " data-g="1" data-s="12" data-d="300">통화 중에 삐, 하고 대기음이 한 번 울렸다. 지아는 받지 않았다.</p>
+
+<p class="bd-r " data-g="1" data-s="13" data-d="1300">“할 얘기 있어. 내일 아침 여섯 시, 학교 정문.”</p>
+
+<p class="bd-r " data-g="1" data-s="14">“왜 그렇게 일찍?”</p>
+
+<p class="bd-r " data-g="1" data-s="15">잠깐 말이 끊겼다.</p>
+
+<p class="bd-r " data-g="1" data-s="16">“그때 아니면 못 할 것 같아서.”</p>
+
+<p class="bd-r " data-g="1" data-s="17">“내일 꼭 나와.”</p>
+
+<p class="bd-r " data-g="1" data-s="18">알겠다고 하고 끊었다.</p>
+
+<p class="bd-r " data-g="1" data-s="19" data-d="1100">적고 나니까 더 또렷해졌다. 그래, 걸었다. 연결음도 들었다.</p>
+
+<p class="bd-r " data-g="1" data-s="20">근데 정작 무슨 얘긴지는 안 알려 줬다.</p>
+
+<div class="bd-r bd-links" data-g="1" data-s="21" data-d="900"><div class="f5-story-next f5-choices ">[[지아한테 물어본다.->지아의 대답]]</div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 지아의 대답 [임바다분기 대본반영 B05] {"position":"150,700","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->통화 기록]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<div class="f5-chat-phone"><div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>지아</span><span class="f5-chat-menu">⋮</span></div><div id="bd-chat" class="f5-chat-messages" aria-live="polite"><div class="f5-chat-message me bd-r" data-g="0" data-s="1" data-d="600"><div class="f5-chat-sender">나</div><div class="f5-chat-bubble">“어제 통화한 거 말이야. 오늘 여섯 시 맞지?”</div></div><div class="f5-chat-message friend bd-r" data-g="0" data-s="3" data-d="900"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“무슨 통화?”</div></div><div class="f5-chat-message me bd-r" data-g="0" data-s="4" data-d="900"><div class="f5-chat-sender">나</div><div class="f5-chat-bubble">“어젯밤에. 너 할 얘기 있다며.”</div></div><div class="f5-chat-message friend bd-r" data-g="0" data-s="5" data-d="900"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“나 어제 너랑 전화 안 했는데?”</div></div><div class="f5-chat-message me bd-r" data-g="0" data-s="7" data-d="900"><div class="f5-chat-sender">나</div><div class="f5-chat-bubble">“11시 48분. 내가 걸었잖아.”</div></div><div class="f5-chat-message friend bd-r" data-g="0" data-s="9" data-d="900"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble bd-shotb"><span class="bd-shot">금요일 · 오후 11:48<br>통화 시간 21분<br><i></i></span></div></div><div class="f5-chat-message friend bd-r" data-g="0" data-s="11" data-d="900"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“그 시간엔 다른 사람이랑 통화했어.”</div></div><div class="f5-chat-message me bd-r" data-g="0" data-s="12" data-d="800"><div class="f5-chat-sender">나</div><div class="f5-chat-bubble">“누구?”</div></div><div class="f5-chat-message friend bd-r" data-g="0" data-s="13" data-d="900"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“그냥 아는 사람.”</div></div><div class="f5-chat-message friend bd-r" data-g="0" data-s="14" data-d="900"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“오늘은 그냥 집에 있어. 나중에 얘기하자.”</div></div><div class="f5-chat-message friend bd-r" data-g="1" data-s="19" data-d="1200" data-if="b_jia=press"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“정 궁금하면 나와. 일곱 시, 정문 앞 카페.”</div></div><div class="f5-chat-message friend bd-r" data-g="1" data-s="22" data-d="1000" data-if="b_jia=trust"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“…여섯 시 말고 일곱 시. 정문 앞 카페. 거기서 말할게.”</div></div></div><div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div></div>
+<p class="bd-r " data-g="0" data-s="2" data-d="900">보내자마자 답장이 왔다. 이 시간에 깨어 있었나.</p>
+
+<p class="bd-r " data-g="0" data-s="6" data-d="1100">화면을 한참 봤다. 열한 시 넘어서 분명히 통화했다. 목소리도, 대기음까지 기억나는데.</p>
+
+<p class="bd-r " data-g="0" data-s="8" data-d="1000">잠시 뒤 사진이 한 장 왔다. 통화 목록 캡처였다.</p>
+
+<p class="bd-r " data-g="0" data-s="10" data-d="900">금요일 오후 11시 48분. 통화 시간 21분. 상대 이름은 손가락으로 가려져 있었다.</p>
+
+<p class="bd-r " data-g="0" data-s="15" data-d="1100">지아는 까먹은 사람처럼 말하지 않았다. 오히려 무슨 말을 해야 할지 고르는 사람 같았다.</p>
+
+<p class="bd-r " data-g="0" data-s="16" data-d="900">뭐라고 보내지.</p>
+
+<div class="bd-r bd-choice f5-chat-options" data-g="0" data-s="17" data-d="500" data-chat="bd-chat"><button type="button" class="f5-chat-option" data-set="b_jia=press" data-say="누군데. 이름은 왜 가려?">추궁한다. “누군데. 이름은 왜 가려?”</button><button type="button" class="f5-chat-option" data-set="b_jia=trust" data-say="알겠어. 근데 무슨 일 있으면 말해.">믿어 준다. “알겠어. 근데 무슨 일 있으면 말해.”</button></div>
+
+<p class="bd-r " data-g="1" data-s="18" data-d="900" data-if="b_jia=press">숫자 1이 한참 안 사라졌다.</p>
+
+<p class="bd-r " data-g="1" data-s="20" data-d="900" data-if="b_jia=press">말투가 차가웠다. 아니, 먼저 차갑게 군 건 나였나.</p>
+
+<p class="bd-r " data-g="1" data-s="21" data-d="1100" data-if="b_jia=trust">한참 뒤에 답장이 왔다.</p>
+
+<p class="bd-r " data-g="1" data-s="23" data-d="900" data-if="b_jia=trust">약속이 한 시간 밀렸다. 그래도 없어진 건 아니었다.</p>
+
+<div class="bd-r bd-links" data-g="1" data-s="24" data-d="900"><div class="f5-story-next"><span class="f5-next">[[다음 이야기->남겨진 시간]]</span></div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 남겨진 시간 [임바다분기 대본반영 B06] {"position":"150,850","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->지아의 대답]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>오전 6시 58분. 정문 앞 카페는 막 문을 연 참이었다.</p>
+
+<p>지아는 창가 자리에 먼저 와 있었다.</p>
+
+<p data-if="b_jia=press">지아는 나를 보고도 손을 안 흔들었다. 괜히 어제 일까지 내 탓 같았다.</p>
+
+<p data-if="b_jia=trust">지아가 고개만 까딱했다. 말해 준다더니 메뉴판만 보고 있었다. 그래도 와 있었다. 그거면 됐다.</p>
+
+<p>앉자마자 메모를 꺼냈다.</p>
+
+<p>“봐. 여섯 시, 정문. 네가 그랬잖아.”</p>
+
+<p>지아는 종이를 읽고 고개를 저었다.</p>
+
+<p>“나 정말 그런 말 안 했어. 이건 네가 쓴 거잖아.”</p>
+
+<p>틀린 말은 아니었다.</p>
+
+<p>지아가 휴대폰을 내밀었다. 나랑 하는 대화창이었다.</p>
+
+<div class="f5-chat-phone"><div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>이현</span><span class="f5-chat-menu">⋮</span></div><div id="bd-chat" class="f5-chat-messages" aria-live="polite"><div class="f5-chat-system">사흘 전 · 과제 얘기</div><div class="f5-chat-system">금요일 오후 11:51</div><div class="f5-chat-message friend"><div class="f5-chat-sender">이현</div><div class="f5-chat-bubble">“늦었으니까 내일 얘기하자.”</div></div><div class="f5-chat-system">오늘 새벽</div><div class="f5-chat-message friend"><div class="f5-chat-sender">이현</div><div class="f5-chat-bubble">“어제 통화한 거 말이야. 오늘 여섯 시 맞지?”</div></div><div class="f5-chat-message friend"><div class="f5-chat-sender">이현</div><div class="f5-chat-bubble">“11시 48분. 내가 걸었잖아.”</div></div></div><div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div></div>
+<p>내가 보낸 걸로 돼 있었다. 근데 내 휴대폰엔 없었다. 쓴 기억도 없었다.</p>
+
+<p>그 바로 밑에 오늘 새벽 내가 보낸 말들이 붙어 있었다. 한 사람이 쓴 것처럼.</p>
+
+<p>뭐야, 이거.</p>
+
+<p class="bd-r " data-g="0" data-s="4" data-d="900">그때 지아 휴대폰이 짧게 울렸다.</p>
+
+<div class="bd-r bd-lock" data-g="0" data-s="5" data-d="700"><div class="bd-lock-time">07:12</div><div class="bd-banner bd-r" data-g="0" data-s="6" data-d="600" data-hide="500"><b>■■</b>…지금 어디야</div></div>
+
+<p class="bd-r " data-g="0" data-s="7" data-d="1300">지아가 화면을 확 엎었다. 이름은 못 봤다. 두 글자였던 것 같기도 하고.</p>
+
+<p class="bd-r " data-g="0" data-s="8" data-d="1000">지아 얼굴이 아까랑 달랐다.</p>
+
+<p class="bd-r " data-g="0" data-s="9" data-d="1000">지아는 나를 보다가 조심스럽게 물었다.</p>
+
+<p class="bd-r " data-g="0" data-s="10" data-d="1000">“근데 너 어제 공책 가지러 나간다고 하지 않았어?”</p>
+
+<p class="bd-r " data-g="0" data-s="11" data-d="800">“무슨 공책?”</p>
+
+<p class="bd-r " data-g="0" data-s="12" data-d="1000">“과제 때문에 필요한 거. 무인 출력실 간다고 했잖아.”</p>
+
+<p class="bd-r " data-g="0" data-s="13" data-d="1000">“…같이 가 볼래? 거기 분실물 모아 두는 데 있어.”</p>
+
+<p class="bd-r " data-g="0" data-s="14" data-d="1000">이상했다. 아까는 집에 있으라던 애가.</p>
+
+<p class="bd-r " data-g="0" data-s="15" data-d="1100">근데 지아가 뭘 숨기든, 지금 내 앞에 앉아 있는 건 지아였다. 할 얘기가 있다던 그 지아.</p>
+
+<p class="bd-r " data-g="0" data-s="16" data-d="900">뭐라도 말해야 할 것 같았다.</p>
+
+<div class="bd-r bd-choice f5-chat-options" data-g="0" data-s="17" data-d="500"><button type="button" class="f5-chat-option" data-set="b_cafe=confess">그날 밤 얘기를 털어놓는다.</button><button type="button" class="f5-chat-option" data-set="b_cafe=hide">숨긴다. “별거 아니야. 가자.”</button></div>
+
+<p class="bd-r " data-g="1" data-s="18" data-d="1000" data-if="b_cafe=confess">“사흘째 답장 없어서 걸었어. 열한 시 넘어서 전화하면 진상인 거 아는데. 그래도.”</p>
+
+<p class="bd-r " data-g="1" data-s="19" data-d="1000" data-if="b_cafe=confess">지아는 컵만 만지작거렸다.</p>
+
+<p class="bd-r " data-g="1" data-s="20" data-d="1000" data-if="b_cafe=confess">“…그래서 전화한 거야?”</p>
+
+<p class="bd-r " data-g="1" data-s="21" data-d="1000" data-if="b_cafe=confess">“응.”</p>
+
+<p class="bd-r " data-g="1" data-s="22" data-d="1000" data-if="b_cafe=confess">지아가 한참 뒤에 일어났다. “가자.” 목소리가 아까보다 작았다.</p>
+
+<p class="bd-r " data-g="1" data-s="23" data-d="1000" data-if="b_cafe=hide">“별거 아니야. 가자.”</p>
+
+<p class="bd-r " data-g="1" data-s="24" data-d="1000" data-if="b_cafe=hide">지아는 대답 대신 먼저 일어났다.</p>
+
+<p class="bd-r " data-g="1" data-s="25" data-d="1000" data-if="b_cafe=hide">등만 보고 따라 나갔다. 할 얘기가 뭐였는지는 또 못 물었다.</p>
+
+<div class="bd-r bd-links" data-g="1" data-s="26" data-d="900"><div class="f5-story-next"><span class="f5-next">[[다음 이야기->두 번째 기록]]</span></div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 두 번째 기록 [임바다분기 대본반영 B07] {"position":"150,1000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->남겨진 시간]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>무인 출력실은 학교 근처 건물 1층에 있었다.</p>
+
+<p>이른 시간이라 아무도 없었다. 출력기 세 대가 웅웅거리는 소리만 났다.</p>
+
+<p>구석에 기계가 하나 더 있었다. 이름표도 없이 “점검 중” 종이만 붙어 있었다.</p>
+
+<p>지아가 그쪽을 안 보려는 것 같았다. 기분 탓인가.</p>
+
+<p>지아가 벽에 붙은 분실물 안내문을 가리켰다. 카운터 옆 상자에 검은 공책이 하나 있었다. 표지는 내가 쓰는 거랑 똑같았고, 안쪽엔 ‘이현’이라고 적혀 있었다.</p>
+
+<p>내 필체였다.</p>
+
+<p>지난주 강의 필기, 옆에 끄적인 낙서까지 다 익숙했다. 근데 주머니 속 메모랑 대 보니 뜯긴 자리가 안 맞았다. 집에 있는 공책이랑은 다른 공책이었다.</p>
+
+<p>분실물 기록엔 이렇게 적혀 있었다.</p>
+
+<p>금요일 오후 11시 56분.<br>2번 출력기.<br>검은 공책.</p>
+
+<p>그 시간에 나는 집에서 메모를 쓰고 있었는데.</p>
+
+<p>공책 뒷장을 펼쳤다.</p>
+
+<p>“전화는 결국 못 했다.”</p>
+
+<p>급하게 쓸 때 내 글씨였다. 근데 나는 걸었다. 연결음도 들었다.</p>
+
+<p data-if="b_cafe=confess">공책을 지아 쪽으로 돌렸다. 지아는 그 한 줄을 오래 봤다. “…이거 네 글씨 맞아?” 대답을 못 했다.</p>
+
+<p data-if="b_cafe=hide">지아가 물었다. “뭐라고 적혀 있어?” “별거 아니야.” 거짓말하려던 건 아니었다. 그냥 뭐라고 설명할지 몰랐다.</p>
+
+<p>그때 점검 중이라던 그 기계 화면이 저절로 켜졌다. ‘출력 대기 1건’.</p>
+
+<p><button type="button" id="f5-rc-start" class="f5-inline-btn" data-glitch="1">기계 화면을 누른다.</button></p>
+
+<div id="f5-rc-stage" hidden>
+
+<div id="f5-receipt" class="f5-rc" data-stage="processing">
+  <div class="f5-rc-machine">
+    <div class="f5-rc-header">
+      <div class="f5-rc-status"><span class="f5-rc-icon" aria-hidden="true"></span><div role="status" aria-live="polite"><span class="f5-rc-label">주문 처리 중</span></div></div>
+    </div>
+    <div class="f5-rc-screen"><p style="margin:0;text-align:center;letter-spacing:.2em;font-size:13px">&nbsp;</p></div>
+    <div class="f5-rc-slot" aria-hidden="true"></div>
+  </div>
+  <div class="f5-rc-output">
+    <div class="f5-rc-feed" aria-hidden="true">
+      <article class="f5-rc-paper">
+        <p class="bd-blank">(　　　　　　　　)</p>
+        <hr>
+        <div class="f5-rc-row"><span>일시</span><span>토요일 07:14</span></div>
+        <div class="f5-rc-row"><span>이용자</span><span>이현(1)</span></div>
+        <hr>
+        <div class="f5-rc-row"><span>23:48 지아</span><span>발신 취소 · 통화 00:00</span></div>
+        <div class="f5-rc-row"><span>23:51 지아</span><span>“늦었으니까 내일 얘기하자.”</span></div>
+        <div class="f5-rc-row" data-if="b_jia=press"><span>05:12 지아</span><span>“알겠어. 근데 무슨 일 있으면 말해.”</span></div>
+        <div class="f5-rc-row" data-if="b_jia=trust"><span>05:12 지아</span><span>“누군데. 이름은 왜 가려?”</span></div>
+        <div class="f5-rc-row" data-if="b_cafe=confess"><span>06:59 지아</span><span>“별거 아니야. 가자.”</span></div>
+        <div class="f5-rc-row" data-if="b_cafe=hide"><span>06:59 지아</span><span>“사흘째 답장 없어서 걸었어.”</span></div>
+        <hr>
+        <p class="f5-rc-note">같은 파일이 있습니다.</p>
+      </article>
+    </div>
+  </div>
+</div>
+
+<div class="f5-rc-replay-wrap"><button type="button" class="f5-inline-btn f5-rc-replay" hidden>다시 출력한다.</button></div>
+
+
+<div id="f5-rc-after" hidden>
+<p>기계가 종이 한 장을 뱉어 냈다. 영수증처럼 생겼는데 금액 칸이 없었다.</p>
+<p>잠깐 보고만 있었다. 그래도 뜯었다.</p>
+<p>점검 중이라더니. 뭘 뽑았다는 건데.</p>
+<p>이용자 칸에 내 이름이 있었다. 뒤에 (1)이 붙어서.</p>
+<p>23시 48분, 통화 시간 00:00. 걸었다가 연결되기도 전에 끊은 기록이었다.</p>
+<p>그 밑은 더 이상했다. 새벽에 보낼까 하다 안 보낸 말. 아까 카페에서 할까 하다 안 한 말까지 찍혀 있었다.</p>
+<p>내가 고르지 않은 쪽을 누가 대신 고른 것처럼.</p>
+<p>기계 위에 뭔가 붙어 있었다. 손톱만 한 나방이었다.<span class="bd-moth1" role="img" aria-label="작은 나방. 가까이 가면 날아간다"></span></p>
+<p>이 시간에, 실내에. 뭐야 진짜.</p>
+<p>종이를 접다가 공책 사이에 낀 걸 발견했다. 카세트테이프였다. 라벨에 손글씨로 시간이 적혀 있었다.</p>
+<p>23:48.</p>
+<p>카운터 옆에는 ‘분실물 확인용’이라는 쪽지가 붙은 낡은 카세트 플레이어가 있었다.</p>
+<div class="f5-story-next f5-choices">[[테이프를 플레이어에 넣는다.->녹음된 밤]]</div>
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->녹음된 밤]]</span></div>
+</div>
+</div>
+
+</div><<done>><<run setup.initBada()>><<run setup.initRcRoom()>><</done>>
+
+:: 녹음된 밤 [임바다분기 대본반영 B08] {"position":"150,1075","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->두 번째 기록]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>테이프를 꺼내는데 지아 휴대폰이 또 울렸다.</p>
+
+<p>“잠깐 전화 좀 받고 올게.”</p>
+
+<p>대답도 듣기 전에 지아는 문 밖으로 나갔다. 목도리는 의자에 걸어 둔 채였다. 유리문 너머로 등만 보였다. <span class="bd-tremble">딸랑.</span></p>
+
+<p>테이프를 넣자 플레이어 안에서 릴이 천천히 돌기 시작했다.</p>
+
+<p>누가 이걸 녹음했는지는 모르겠다. 요즘 누가 테이프를 써.</p>
+
+<div class="f5-cs-scene" id="f5-cs" data-end="42000">
+<div class="f5-cs-deck">
+  <div class="f5-cs-tape" id="f5-cs-tape">
+    <div class="f5-cs-label"><span class="f5-cs-time">23:48</span><div class="f5-cs-window"><i class="f5-cs-reel" id="f5-cs-reel1"></i><i class="f5-cs-reel" id="f5-cs-reel2"></i></div></div>
+  </div>
+  <div class="f5-cs-btns">
+    <button type="button" id="f5-cs-rew" aria-label="되감기">◀◀</button>
+    <button type="button" id="f5-cs-play" aria-label="재생">▶</button>
+    <button type="button" id="f5-cs-stop" aria-label="정지">■</button>
+  </div>
+  <p class="f5-cs-state" id="f5-cs-state">정지</p>
+</div>
+
+<div id="f5-cs-lines" class="f5-cs-lines" aria-live="polite">
+  <p class="f5-cs-l f5-cs-noise" data-t="300" data-who="x">테이프를 틀자마자 익숙한 목소리 하나와, 조금 낯설지만 어디선가 들어 본 목소리가 같이 녹음기 밖으로 흘러나와 출력실에 퍼졌다.</p>
+  <p class="f5-cs-l f5-cs-noise" data-t="2300" data-who="x">숨소리. 한참 아무 말도 없었다.</p>
+  <p class="f5-cs-l" data-t="5000" data-who="x2"><small>(???)</small>“이 시간에 전화하면…”</p>
+  <p class="f5-cs-l f5-cs-noise" data-t="7000" data-who="x">뚝.</p>
+  <p class="f5-cs-l" data-t="8400" data-who="x2"><small>(???)</small>“…됐다. 늦었으니까 내일 얘기하자.”</p>
+  <p class="f5-cs-l f5-cs-noise" data-t="10800" data-who="x">치이익……</p>
+  <p class="f5-cs-l f5-cs-noise" data-t="12600" data-who="x">지잉. 누가 전화를 받았다.</p>
+  <p class="f5-cs-l" data-t="14400" data-who="jia"><small>(???)</small>“너 아까 왜 걸다 끊었어.”</p>
+  <p class="f5-cs-l" data-t="16400" data-who="x2"><small>(???)</small>“그냥.”</p>
+  <p class="f5-cs-l" data-t="18000" data-who="jia"><small>(???)</small>“걔한테 전화 왔어.”</p>
+  <p class="f5-cs-l" data-t="19800" data-who="x2"><small>(???)</small>“…뭐래.”</p>
+  <p class="f5-cs-l" data-t="21400" data-who="jia"><small>(???)</small>“사흘째 왜 답장 안 하냐고.”</p>
+  <p class="f5-cs-l" data-t="23400" data-who="x2"><small>(???)</small>“그래서.”</p>
+  <p class="f5-cs-l" data-t="25000" data-who="jia"><small>(???)</small>“할 얘기 있다고 했어. 내일 여섯 시. 정문.”</p>
+  <p class="f5-cs-l" data-t="27600" data-who="x2"><small>(???)</small>“잘했네. 그때 끝내.”</p>
+  <p class="f5-cs-l" data-t="29600" data-who="jia"><small>(???)</small>“……”</p>
+  <p class="f5-cs-l" data-t="31400" data-who="x2"><small>(???)</small>“왜 대답 안 해.”</p>
+  <p class="f5-cs-l" data-t="33800" data-who="jia"><small>(지아)</small>“……너는 끊었잖아.”</p>
+  <p class="f5-cs-l f5-cs-noise" data-t="36800" data-who="x">치익……</p>
+  <p class="f5-cs-l" data-t="38800" data-who="jia"><small>(지아)</small>“걔는 걸더라. 이 시간에.”</p>
+</div>
+
+<div id="f5-cs-after" hidden>
+
+<p>목소리는 내 거였다. 근데 나는 저렇게 말 안 한다.</p>
+
+<p>“할 얘기 있어. 내일 여섯 시. 정문.” 지아가 나한테 한 말이 저기서 나왔다. 저 목소리가 시킨 거였다.</p>
+
+<p>그때 끝내. 뭘.</p>
+
+<p>근데 이상하게 제일 오래 남은 건 마지막 말이었다.</p>
+
+<p>걔는 걸더라.</p>
+
+<p data-if="b_night=later">공책에 적다가 손가락이 멈칫했던 게 떠올랐다. 그 버튼을 누른 게 저쪽이었다.</p>
+
+<p>유리문 밖을 봤다. 지아는 아직 통화 중이었다. 이쪽은 안 보고.</p>
+
+<div class="f5-story-next f5-choices">[[공책을 놓고 간 사람을 확인한다.->받지 않은 전화]]</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->받지 않은 전화]]</span></div>
+
+</div>
+</div>
+
+</div><<done>><<run setup.initBada()>><<run setup.initCassette()>><</done>>
+
+:: 받지 않은 전화 [임바다분기 대본반영 B09] {"position":"150,1150","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->녹음된 밤]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>분실물 기록 밑에 관리인 번호가 적혀 있었다. 걸었다. 야간 점검하고 아직 퇴근 전이라고 했다.</p>
+
+<div class="bd-call"><div class="bd-call-name">무인 출력실 관리</div><div class="bd-call-sub" data-timer="1">00:00</div></div>
+
+<p class="bd-r " data-g="0" data-s="1" data-d="1300">“검은 공책이요? 그 학생 거구나.”</p>
+
+<p class="bd-r " data-g="0" data-s="2" data-d="1100">“공책을 놓고 간 사람을 보셨어요?”</p>
+
+<p class="bd-r " data-g="0" data-s="3" data-d="1100">“네. 밤늦게 출력하던 학생이었어요. 공책 안 가져가느냐고 했더니 자기 거 아니라고 하던데.”</p>
+
+<p class="bd-r " data-g="0" data-s="4" data-d="1100">공책 표지 안쪽에 적힌 이름을 봤다.</p>
+
+<p class="bd-r " data-g="0" data-s="5" data-d="1100">이현.</p>
+
+<p class="bd-r " data-g="0" data-s="6" data-d="1100">“몇 시쯤이었어요?”</p>
+
+<p class="bd-r " data-g="0" data-s="7" data-d="1100">“열두 시 조금 전이요. 검은 옷 입고 있었어요.”</p>
+
+<p class="bd-r " data-g="0" data-s="8" data-d="1100">관리인은 끊으려다 생각났다는 듯 덧붙였다.</p>
+
+<p class="bd-r " data-g="0" data-s="9" data-d="1100">“문 앞에서 한참 휴대폰만 보고 있더라고요. 전화하려다 안 하는 사람처럼.”</p>
+
+<p class="bd-r " data-g="0" data-s="10" data-d="1100">“어떻게 아셨어요?”</p>
+
+<p class="bd-r " data-g="0" data-s="11" data-d="1100">“혼잣말을 해서요. 늦었으니까 내일 얘기하자고.”</p>
+
+<p class="bd-r " data-g="0" data-s="12" data-d="1100">테이프에서 들은 그 목소리였다.</p>
+
+<p class="bd-r " data-g="0" data-s="13" data-d="1100">“근데 학생, 오늘 새벽에도 왔었잖아요.”</p>
+
+<p class="bd-r " data-g="0" data-s="14" data-d="1100">“네?”</p>
+
+<p class="bd-r " data-g="0" data-s="15" data-d="1100">“여섯 시 조금 전에요. CCTV에 찍혔던데. 문 앞에 잠깐 있다가 정문 쪽으로 가더라고요.”</p>
+
+<p class="bd-r " data-g="0" data-s="16" data-d="1100">아무 말도 못 했다.</p>
+
+<p class="bd-r " data-g="0" data-s="17" data-d="1100">“여보세요? 학생?”</p>
+
+<p class="bd-r " data-g="0" data-s="18" data-d="1100">그냥 끊었다.</p>
+
+<div class="bd-r bd-endcall" data-g="0" data-s="19" data-d="500" data-endcall="1" style="display:none!important"></div>
+
+<p class="bd-r " data-g="0" data-s="20" data-d="1500">여섯 시. 정문.</p>
+
+<p class="bd-r " data-g="0" data-s="21" data-d="1100">원래 내가 거기 있어야 했던 시간이었다.</p>
+
+<p class="bd-r " data-g="0" data-s="22" data-d="1100">지아는 그걸 일곱 시로 바꿨다.</p>
+
+<p class="bd-r " data-g="0" data-s="23" data-d="1100">그때 끝내. 테이프 속 목소리가 다시 떠올랐다. 뭘 끝내려고 했는지는 몰라도, 거기 서 있던 건 내가 아니었다.</p>
+
+<p class="bd-r " data-g="0" data-s="24" data-d="1100">유리문 밖을 봤다.</p>
+
+<p class="bd-r " data-g="0" data-s="25" data-d="1100">지아가 없었다.</p>
+
+<div class="bd-r bd-links" data-g="0" data-s="26" data-d="900"><div class="f5-story-next f5-choices ">[[지아를 찾는다.->빈자리]]</div><div class="f5-story-next"><span class="f5-next">[[다음 이야기->빈자리]]</span></div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 빈자리 [임바다분기 대본반영 B10] {"position":"150,1300","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->받지 않은 전화]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>문을 열고 나갔다. 딸랑.</p>
+
+<p>지아는 없었다. 건물 앞에도, 길 건너에도.</p>
+
+<p>전화를 걸었다.</p>
+
+<div class="bd-call"><div class="bd-call-name">지아</div><div class="bd-call-sub">발신 중…</div></div>
+
+<i class="bd-r" style="display:none" data-g="0" data-s="1" data-d="1300" data-sub="통화 중"></i>
+
+<p class="bd-r " data-g="0" data-s="2" data-d="700">통화 중이었다. 누구랑.</p>
+
+<p class="bd-r " data-g="0" data-s="3" data-d="1200">다시 들어왔다. 의자 위에 지아 목도리가 그대로 있었다. 금방 온다는 거겠지.</p>
+
+<p class="bd-r " data-g="0" data-s="4" data-d="1100">딸랑.</p>
+
+<p class="bd-r " data-g="0" data-s="5" data-d="1100">지아인 줄 알았다.</p>
+
+<p class="bd-r " data-g="0" data-s="6" data-d="1100">검은 옷이었다.</p>
+
+<p class="bd-r " data-g="0" data-s="7" data-d="1300">얼굴을 봤다. 매일 거울에서 보는 얼굴이었다. 근데 표정이 달랐다. 입꼬리 한쪽만 올리는 거, 나는 저렇게 안 웃는다.</p>
+
+<p class="bd-r bd-x" data-g="0" data-s="8" data-d="1300">“공책은 핑계고. 너 보러 왔어. 이번엔 네가 먼저 와 있네.”</p>
+
+<p class="bd-r " data-g="0" data-s="9" data-d="1200">목소리도 내 거였다. 테이프에서 들은 그대로.</p>
+
+<p class="bd-r " data-g="0" data-s="10" data-d="1200">“…너 뭐야.”</p>
+
+<div class="bd-r bd-over" data-g="0" data-s="11" data-d="900"><span>“너 뭐야.”</span><span>“너 뭐야.”</span></div>
+
+<p class="bd-r " data-g="0" data-s="12" data-d="1200">걔가 먼저 웃었다.</p>
+
+<p class="bd-r bd-x" data-g="0" data-s="13" data-d="1200">“지아 기다려? 안 와. 내가 불렀거든.”</p>
+
+<div class="bd-r bd-mothbox" data-g="0" data-s="14" data-d="900"></div>
+
+<p class="bd-r " data-g="0" data-s="15" data-d="300" data-moth="3">기계 위 나방이 늘어 있었다. 두 마리, 세 마리.</p>
+
+<p class="bd-r " data-g="0" data-s="16" data-d="1200" data-moth="4">걔가 내 손에 든 종이를 봤다.</p>
+
+<p class="bd-r bd-x" data-g="0" data-s="17" data-d="1200" data-moth="5">“그거 내 거야. 이름 봐. 이현(1).”</p>
+
+<p class="bd-r bd-x" data-g="0" data-s="18" data-d="1300" data-moth="6">“어젯밤에 고민 엄청 했어. 걸까 말까. 안 걸었지. 근데 넌 걸더라.”</p>
+
+<p class="bd-r " data-g="0" data-s="19" data-d="1100" data-moth="7">한 발 다가왔다.</p>
+
+<p class="bd-r bd-x" data-g="0" data-s="20" data-d="1300" data-moth="8">“그거 되게 구차하던데. 여섯 시에 나왔으면 깔끔했을 텐데.”</p>
+
+<p class="bd-r " data-g="0" data-s="21" data-d="1200" data-moth="9">등 뒤가 출력기였다. 더 물러날 데가 없었다.</p>
+
+<p class="bd-r " data-g="0" data-s="22" data-d="1300">떠오르는 건 두 가지였다. 내가 진짜라는 걸 보여 주든가. 지아한테 전화하든가.</p>
+
+<p class="bd-r " data-g="0" data-s="23" data-d="1100" data-if="b_jia=press&b_cafe=hide">근데 받기는 할까. 아까 그렇게 굴어 놓고.</p>
+
+<p class="bd-r " data-g="0" data-s="24" data-d="1100" data-if="b_jia=trust|b_cafe=confess">아까 지아 목소리가 작아졌던 게 떠올랐다.</p>
+
+<div class="bd-r bd-links" data-g="0" data-s="25" data-d="1000"><div class="f5-story-next f5-choices bd-flicker"><<link "증명한다. 공책이랑 메모를 꺼낸다." "같은 종이">><<set $b_climax to "prove">><</link>><<link "지아에게 전화를 건다." "다시 건 전화">><<set $b_climax to "redial">><</link>></div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 다시 건 전화 [임바다분기 대본반영 B11] {"position":"50,1500","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->빈자리]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>휴대폰을 꺼냈다. 손이 좀 떨렸다.</p>
+
+<div class="bd-call"><div class="bd-call-name">지아</div><div class="bd-call-sub">오후 11:48</div><div class="bd-r bd-choice bd-callbtns" data-g="0" data-s="3" data-d="500" data-vanish="1"><button type="button" class="bd-go" aria-label="전화를 건다" title="전화를 건다"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></button></div><div class="bd-r bd-choice bd-callbtns" data-g="1" data-s="7" data-d="500" data-if="b_jia=press&b_cafe=hide" data-vanish="1"><button type="button" class="bd-go" aria-label="한 번 더 건다" title="한 번 더 건다"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></button></div><div class="bd-gesture" aria-hidden="true"></div></div>
+
+<div class="bd-mothbox" data-start="9" aria-hidden="true"></div>
+
+<p class="bd-r bd-x" data-g="0" data-s="1" data-d="800">걔가 웃었다. “또 걸어? 이 상황에?”</p>
+
+<p class="bd-r " data-g="0" data-s="2" data-d="1300">망설였다. 아까 통화 중이던데. 지금 걸면 진짜 구차한가.</p>
+
+<p class="bd-r " data-g="1" data-s="4" data-d="700">그래도 걸었다.</p>
+
+<i class="bd-r" style="display:none" data-g="1" data-s="5" data-d="600" data-sub="발신 중…"></i>
+
+<i class="bd-r" style="display:none" data-g="1" data-s="6" data-d="1800" data-if="b_jia=press&b_cafe=hide" data-sub="받지 않음"></i>
+
+<p class="bd-r " data-g="2" data-s="8" data-d="600" data-if="b_jia=press&b_cafe=hide">한 번 더 걸었다.</p>
+
+<i class="bd-r" style="display:none" data-g="2" data-s="9" data-d="400" data-if="b_jia=press&b_cafe=hide" data-sub="발신 중…"></i>
+
+<p class="bd-r " data-g="2" data-s="10" data-d="1300"><span class="bd-tremble">뚜르… 뚜르…</span></p>
+
+<i class="bd-r" style="display:none" data-g="2" data-s="11" data-d="700" data-sub="통화 중"></i>
+
+<p class="bd-r " data-g="2" data-s="12" data-d="1300">“…여보세요.”</p>
+
+<p class="bd-r " data-g="2" data-s="13" data-d="1150">지아였다. 목소리가 작았다. 어젯밤처럼.</p>
+
+<p class="bd-r " data-g="2" data-s="14" data-d="1150">증명할 말은 하나도 생각이 안 났다. 그래서 그냥 했다.</p>
+
+<p class="bd-r " data-g="2" data-s="15" data-d="1150">“사흘째 답장 없어서 걸었어. 어젯밤에. 다른 이유 없어.”</p>
+
+<p class="bd-r " data-g="2" data-s="16" data-d="1150">“…….”</p>
+
+<p class="bd-r " data-g="2" data-s="17" data-d="1150">“할 얘기 있다며. 이제 해도 돼. 듣고 있을게.”</p>
+
+<p class="bd-r " data-g="2" data-s="18" data-d="1150">수화기 너머가 조용했다. 그리고 등 뒤에서 딸랑, 소리가 났다.</p>
+
+<p class="bd-r " data-g="2" data-s="19" data-d="1150">지아가 문 앞에 서 있었다. 휴대폰을 귀에 댄 채로.</p>
+
+<p class="bd-r " data-g="2" data-s="20" data-d="1150">지아는 나 말고 걔를 봤다.</p>
+
+<p class="bd-r " data-g="2" data-s="21" data-d="1150">“그만해.”</p>
+
+<p class="bd-r bd-x" data-g="2" data-s="22" data-d="1150">“뭘.”</p>
+
+<p class="bd-r " data-g="2" data-s="23" data-d="1150">“너는 끊었잖아.” 지아 목소리가 떨렸다. “얘는 걸었어. 지금도.”</p>
+
+<p class="bd-r " data-g="2" data-s="24" data-d="1150">걔 얼굴에서 웃음이 빠졌다. 그 표정은 처음으로 나랑 똑같았다.</p>
+
+<p class="bd-r bd-x" data-g="2" data-s="25" data-d="1150">“…그래.”</p>
+
+<p class="bd-r " data-g="2" data-s="26" data-d="1300" data-mothaway="1">걔는 공책도, 종이도 안 가져갔다. 그냥 나갔다. 딸랑.</p>
+
+<p class="bd-r " data-g="2" data-s="27" data-d="1800">지아랑 나만 남았다. 통화는 아직 안 끊겨 있었다. 바로 앞에 있는데 귀에서도 지아 숨소리가 들렸다.</p>
+
+<div class="bd-r bd-links" data-g="2" data-s="28" data-d="900"><div class="f5-story-next"><span class="f5-next">[[다음 이야기->새로운 약속]]</span></div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 같은 종이 [임바다분기 대본반영 B12] {"position":"250,1500","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->빈자리]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>주머니에서 메모를 꺼냈다. 가방에서 공책도.</p>
+
+<p>“봐. 내 글씨야. 어젯밤에 내가 쓴 거. 뜯긴 자리도 맞아.”</p>
+
+<p>걔는 보지도 않았다.</p>
+
+<p>“그래서?”</p>
+
+<p>“내가 진짜라고.”</p>
+
+<p>걔가 점검 중 기계 화면을 눌렀다. “그럼 이것도 봐.”</p>
+
+<p><button type="button" id="f5-rc-start" class="f5-inline-btn" data-auto="1" data-glitch="1" hidden>기계 화면이 켜진다.</button></p>
+
+<div id="f5-rc-stage" hidden>
+
+<div id="f5-receipt" class="f5-rc" data-stage="processing">
+  <div class="f5-rc-machine">
+    <div class="f5-rc-header">
+      <div class="f5-rc-status"><span class="f5-rc-icon" aria-hidden="true"></span><div role="status" aria-live="polite"><span class="f5-rc-label">주문 처리 중</span></div></div>
+    </div>
+    <div class="f5-rc-screen"><p style="margin:0;text-align:center;letter-spacing:.2em;font-size:13px">&nbsp;</p></div>
+    <div class="f5-rc-slot" aria-hidden="true"></div>
+  </div>
+  <div class="f5-rc-output">
+    <div class="f5-rc-feed" aria-hidden="true">
+      <article class="f5-rc-paper">
+        <p class="bd-blank">(　　　　　　　　)</p>
+        <hr>
+        <div class="f5-rc-row"><span>일시</span><span>토요일 07:31</span></div>
+        <div class="f5-rc-row"><span>이용자</span><span>이현</span></div>
+        <hr>
+        <div class="f5-rc-row"><span>23:48 지아</span><span>발신 · 통화 21:04</span></div>
+        <div class="f5-rc-row"><span>23:59 메모</span><span>“토요일 오전 6시. 학교 정문. 늦지 말 것.”</span></div>
+        <hr>
+        <p class="f5-rc-note">같은 파일이 있습니다.</p>
+      </article>
+    </div>
+  </div>
+</div>
+
+<div class="f5-rc-replay-wrap"><button type="button" class="f5-inline-btn f5-rc-replay" hidden>다시 출력한다.</button></div>
+
+
+<div id="f5-rc-after" hidden>
+<p>걔가 종이를 내 쪽으로 밀었다.</p>
+<p>“이용자 봐. 거긴 (1) 없지.”</p>
+<p>내가 건 전화, 내가 쓴 메모. 내 밤이었다. 근데 걔 손에서 나왔다.</p>
+<p>“먼저 뽑는 사람이 임자야.”</p>
+<p>두 장을 나란히 놨다.</p>
+<div class="bd-papers" aria-hidden="true"><div class="bd-sheet">일시 토요일 07:14<br>이용자 이현(1)<br>23:48 발신 취소<br>통화 00:00</div><div class="bd-sheet">일시 토요일 07:31<br>이용자 이현<br>23:48 발신<br>통화 21:04</div></div>
+<div class="bd-pop" role="alert"><b>같은 파일이 있습니다.</b>원본을 식별할 수 없습니다.</div>
+<p>겹쳐 놓으니 글씨가 번졌다. 어느 게 내 밤인지 알아볼 수가 없었다.</p>
+<p>“증명은 안 돼.” 걔가 말했다. “그럼 방법은 하나지.”</p>
+<div class="bd-mothbox" data-start="30" aria-hidden="true"></div>
+<p>나방이 화면을 덮을 만큼 늘었다. 걔가 손을 뻗었다.</p>
+<p>그때 휴대폰이 울렸다. 아까 그 관리인 번호였다.</p>
+<p>걔가 화면 쪽을 본 사이에 뛰었다.</p>
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->지키지 못한 약속]]</span></div>
+</div>
+</div>
+
+</div><<done>><<run setup.initBada()>><<run setup.initRcRoom()>><</done>>
+
+:: 새로운 약속 [임바다분기 대본반영 분기끝 B13] {"position":"50,1650","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->다시 건 전화]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>지아가 먼저 전화를 끊었다.</p>
+
+<p>“할 얘기.” 지아가 말했다. “원래 여섯 시에 하려던 거. 거기 가지 말라고 하려고 했어.”</p>
+
+<p>“…….”</p>
+
+<p>“나머지는 아직 다 못 해. 나도 정리가 안 돼서. 근데 할게. 이번엔 진짜.”</p>
+
+<p>지아는 목도리를 챙겨서 먼저 나갔다. 정리할 게 있다고 했다. 뭘 정리하는지는 안 물었다. 이번엔 안 물어도 될 것 같았다.</p>
+
+<div class="f5-chat-phone"><div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>지아</span><span class="f5-chat-menu">⋮</span></div><div id="bd-chat" class="f5-chat-messages" aria-live="polite"><div class="f5-chat-message friend bd-r" data-g="0" data-s="2" data-d="1000"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“오늘 오후 네 시. 정문 앞 카페.”</div></div><div class="f5-chat-message friend bd-r" data-g="0" data-s="3" data-d="1400"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">“이번엔 내가 먼저 가 있을게.”</div></div><div class="f5-chat-message me bd-r" data-g="0" data-s="4" data-d="1400"><div class="f5-chat-sender">나</div><div class="f5-chat-bubble">“ㅇㅋ. 늦지 마.”<span class="bd-one bd-gone">1</span></div></div></div><div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div></div>
+<p class="bd-r " data-g="0" data-s="1" data-d="1200">지잉.</p>
+
+<p class="bd-r " data-g="0" data-s="5" data-d="1200">1이 바로 사라졌다.</p>
+
+<p class="bd-r " data-g="0" data-s="6" data-d="1200">공책 빈 페이지에 적었다.</p>
+
+<p class="bd-r bd-hand" data-g="0" data-s="7" data-d="500" data-type="토요일 오후 4시. 정문 앞 카페."></p>
+
+<p class="bd-r " data-g="0" data-s="8" data-d="800">그 밑에 한 줄 더 썼다.</p>
+
+<p class="bd-r bd-hand" data-g="0" data-s="9" data-d="500" data-type="“이번엔 둘 다 아는 약속.”"></p>
+
+<p class="bd-r " data-g="0" data-s="10" data-d="1500">어젯밤 일은 여전히 하나도 설명이 안 됐다. 저 기계도, 테이프도, 걔도.</p>
+
+<p class="bd-r " data-g="0" data-s="11" data-d="1300">그래도 네 시엔 간다. 늦지 않게.</p>
+
+<div class="bd-r bd-links" data-g="0" data-s="12" data-d="900"><div class="f5-story-next" data-blackout><span class="f5-next">[[다음 이야기->계속되는 알람음]]</span></div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: 지키지 못한 약속 [임바다분기 대본반영 분기끝 B14] {"position":"250,1650","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->같은 종이]]</div>
+
+<div class="f5-added f5-bada" id="f5-bd">
+
+<p>얼마나 뛰었는지 모르겠다.</p>
+
+<p>정신 차려 보니 학교 정문이었다. 여섯 시에 오기로 했던 데. 걔가 기다렸다던 데.</p>
+
+<p>주머니에서 메모가 구겨져 나왔다.</p>
+
+<div class="bd-memo" role="img" aria-label="토요일 오전 6시. 학교 정문. 늦지 말 것."><span style="animation-delay:0.00s">토</span><span style="animation-delay:0.09s">요</span><span style="animation-delay:0.18s">일</span><span style="animation-delay:0.27s">&nbsp;</span><span style="animation-delay:0.36s">오</span><span style="animation-delay:0.45s">전</span><span style="animation-delay:0.54s">&nbsp;</span><span style="animation-delay:0.63s">6</span><span style="animation-delay:0.72s">시</span><span style="animation-delay:0.81s">.</span><span style="animation-delay:0.90s">&nbsp;</span><span style="animation-delay:0.99s">학</span><span style="animation-delay:1.08s">교</span><span style="animation-delay:1.17s">&nbsp;</span><span style="animation-delay:1.26s">정</span><span style="animation-delay:1.35s">문</span><span style="animation-delay:1.44s">.</span><span style="animation-delay:1.53s">&nbsp;</span><span style="animation-delay:1.62s">늦</span><span style="animation-delay:1.71s">지</span><span style="animation-delay:1.80s">&nbsp;</span><span style="animation-delay:1.89s">말</span><span style="animation-delay:1.98s">&nbsp;</span><span style="animation-delay:2.07s">것</span><span style="animation-delay:2.16s">.</span></div>
+
+<p>글씨가 번져 있었다. 땀 때문인가.</p>
+
+<div class="f5-chat-phone"><div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>지아</span><span class="f5-chat-menu">⋮</span></div><div id="bd-chat" class="f5-chat-messages" aria-live="polite"><div class="f5-chat-message me bd-r" data-g="0" data-s="1" data-d="900"><div class="f5-chat-sender">나</div><div class="f5-chat-bubble">“어디야”</div></div><div class="f5-chat-message me bd-r" data-g="0" data-s="2" data-d="1100"><div class="f5-chat-sender">나</div><div class="f5-chat-bubble">“나 정문이야”<span class="bd-one">1</span></div></div></div><div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div></div>
+<p class="bd-r " data-g="0" data-s="3" data-d="1200">1이 안 사라졌다.</p>
+
+<p class="bd-r " data-g="0" data-s="4" data-d="1300">전화를 걸까 했다. 손가락이 버튼 위에서 멈췄다.</p>
+
+<p class="bd-r " data-g="0" data-s="5" data-d="1300">되게 구차하던데. 걔 말이 떠올랐다.</p>
+
+<p class="bd-r " data-g="0" data-s="6" data-d="1200">결국 안 걸었다.</p>
+
+<p class="bd-r " data-g="0" data-s="7" data-d="1300">어젯밤 걔처럼.</p>
+
+<p class="bd-r " data-g="0" data-s="8" data-d="1400">정문 앞에 서 있었다. 여섯 시는 한참 지났다.</p>
+
+<p class="bd-r " data-g="0" data-s="9" data-d="1500">그래도 나는 거기서 누군가를 기다렸다. 누굴 기다리는지는 나도 잘 몰랐다.</p>
+
+<div class="bd-r bd-links" data-g="0" data-s="10" data-d="1000"><div class="f5-story-next" data-blackout><span class="f5-next">[[다음 이야기->계속되는 알람음]]</span></div></div>
+
+</div><<done>><<run setup.initBada()>><</done>>
+
+:: IF://EXIST [경민현준 문현준 H01] {"position":"1350,100","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->일상]]</div>
+
+<div class="f5-added f5-gm">
+
+<div class="f5-gm-fig"><img src="{{IMG:gm2}}" alt=""></div>
+
+<p>세상에는 수많은 가짜가 존재한다. 하지만 세상에 존재하는 진짜는 없어지고 하나의 가짜만 남아있다면 그것은 가짜일까 진짜일까.</p>
+
+<p>일단 지아에게 조언을 구해야겠다.</p>
+
+<div id="f5-kakao" class="f5-gm-kakao">
+
+<div class="f5-chat-phone f5-gm-phone"><div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>지아</span><span class="f5-chat-menu">⋮</span></div><div class="f5-chat-messages"><div class="f5-chat-message friend" data-seq="1"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">그래서 어떻게 할거야?</div></div><div class="f5-chat-message me" data-seq="2"><div class="f5-chat-bubble">너가 먼저 접근해줘</div></div><div class="f5-chat-message friend" data-seq="3"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">내가?</div></div><div class="f5-chat-message me" data-seq="4"><div class="f5-chat-bubble">야 잠깐만</div></div><div class="f5-chat-message friend" data-seq="5"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">7JmcPw&#61;&#61;</div></div></div><div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div></div>
+
+</div>
+
+<p>하.. 이현이 잠에서 깨어났나 보다.</p>
+
+<p>이 멍청이는 무음모드도 안해놓고 잠을 자네</p>
+
+/* - 카톡 어플을 닫는다. (카톡 이미지가 꺼지는 영상 혹은 짤) */
+
+<p><button type="button" class="f5-inline-btn" data-close="f5-kakao">카톡 어플을 닫는다.</button></p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->HIDdEn.exe]]</span></div>
+
+</div><<done>><<run setup.initGm()>><<run setup.initGmChat()>><</done>>
+
+:: HIDdEn.exe [경민현준 문현준 H02] {"position":"1350,250","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->IF://EXIST]]</div>
+
+<div class="f5-added f5-gm">
+
+/* 이미지 제거 gm4 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>사람들은 가짜를 싫어하고 진짜만 인정한다. 내가 가짜인걸 들키면 모두 나를 없애려 들거야</p>
+
+<p>쟤만 없으면 되는거지?</p>
+
+<div class="f5-gm-fig"><img src="{{IMG:gm5}}" alt=""></div>
+
+<p><button type="button" class="f5-inline-btn" data-reveal="f5-hd-pick" data-hide="1">따라들어간다.</button></p>
+
+<div id="f5-hd-pick" hidden>
+
+<p>이현이 어떤맛 과자를 고를까?</p>
+
+<div class="f5-choice-col">[[오리지널 맛->OriGin@L?]][[색다른 맛->@nothEr?]]</div>
+
+<p class="f5-dragshow">뭘 고르든 상관없다 결국 내가 고르는 것이 진짜가 될거니까</p>
+
+</div>
+
+/* (드래그 시 보일수 있도록 설정) → 위 문장은 마우스로 드래그(선택)하면 글자가 보입니다 */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->TO:JIA]]</span></div>
+
+</div><<done>><<run setup.initGm()>><</done>>
+
+:: TO:JIA [경민현준 문현준 H03] {"position":"1350,400","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->HIDdEn.exe]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>휴대폰이 진동했다.</p>
+
+<div class="f5-chat-phone f5-gm-phone"><div class="f5-chat-header"><span class="f5-chat-back">‹</span><span>지아</span><span class="f5-chat-menu">⋮</span></div><div class="f5-chat-messages"><div class="f5-chat-message friend" data-seq="1"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">걔는?</div></div><div class="f5-chat-message me" data-seq="3"><div class="f5-chat-bubble">편의점에서 나갔어.</div></div><div class="f5-chat-message friend" data-seq="4"><div class="f5-chat-sender">지아</div><div class="f5-chat-bubble">언제까지 기다릴 건데?</div></div><div class="f5-chat-message me" data-seq="8"><div class="f5-chat-bubble">오늘 만나자.</div></div></div><div class="f5-chat-bottom"><span>＋</span><span class="f5-chat-input"></span><span>☰</span></div></div>
+
+<p class="f5-gm-narr" data-seq="2">나는 과자봉지를 한 손에 쥐고 답장했다</p>
+
+<p class="f5-gm-narr" data-seq="5">나는 비닐봉지를 내려다봤다.</p>
+
+<p class="f5-gm-narr" data-seq="6">이현이 고르지 않은 과자.고작 과자 하나를 가져왔을 뿐이지만</p>
+
+<p class="f5-gm-narr" data-seq="7">이제부터 시작이다</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->typing…]]</span></div>
+
+</div><<done>><<run setup.initGmChat()>><</done>>
+
+:: typing… [경민현준 문현준 H04] {"position":"1350,550","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->TO:JIA]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>지아의 답장이 한참 동안 오지 않았다.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 꼭 그래야 해?</p>
+
+<p class="f5-dl">네가 먼저 접근해 준다며.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그랬지. 근데 걔를 만나 보니까…</p>
+
+<p class="f5-dl">만나 봤어?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 너랑 똑같더라.</p>
+
+<p>나는 화면을 바라봤다. 손에 쥔 과자봉지가 구겨졌다.</p>
+
+<p class="f5-dl">그래서 걔 편이라도 들겠다는 거야?</p>
+
+<p class="f5-typing-ind" aria-hidden="true">입력 중…</p>
+
+/* (‘입력 중…’이 나타났다가 사라진다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그런 뜻이 아니야.</p>
+
+<p class="f5-dl">그럼 오늘 만나서 얘기해.</p>
+
+<p>읽음 표시가 사라지지 않았다.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->LOST//POINT]]</span></div>
+
+</div>
+
+:: LOST//POINT [경민현준 문현준 H05] {"position":"1350,700","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->typing…]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>가라앉힐 수 없는 불안감에 무적정 지아 집앞에서 기다렸다.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 너가 왜 여깄어?</p>
+
+<p class="f5-dl">걔가 사라져야 내가 살아. 너도 알잖아.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 걔가 사라지면 네가 진짜가 돼?</p>
+
+<p class="f5-dl">네가 먼저 도와주겠다며.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그떈 걔를 몰랐어</p>
+
+<p class="f5-dl">이제와서 걔 편에 서겠다는거야?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그런게 아니야.</p>
+
+<p class="f5-dl">너만큼은 내편을 들어줄거라 생각했어 정말 실망이다.</p>
+
+<p>난 그대로 자리를 떠났다. 무작정 돌아왔지만 머릿속은 착잡하다.</p>
+
+/* [연결] 이 유닛의 이전/다음 이야기는 대본에 적혀 있지 않아, typing…의 다음 이야기와 IF//ELSE의 이전 이야기로부터 역으로 이은 임시 연결입니다. */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->IF//ELSE]]</span></div>
+
+</div>
+
+:: IF//ELSE [경민현준 문현준 H06] {"position":"1350,850","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->LOST//POINT]]</div>
+
+<div class="f5-added f5-gm">
+
+/* 이미지 제거 gm7 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>지아의 말이 머릿속을 떠나지 않았다.</p>
+
+<p class="f5-fadeline"><span class="f5-sp f5-sp-jia">지아:</span> 그땐 걔를 몰랐어.</p>
+
+/* (연출: 지아의 대사가 화면 중앙에 잠시 떠 있다가 흐려짐) */
+
+<p>나를 도와주겠다고 했잖아.</p>
+
+<div class="f5-gm-fig"><img src="{{IMG:gm8}}" alt=""></div>
+
+<p>어떻게 해야 하지?</p>
+
+<div class="f5-choice-col">[[지아에게 다시 연락한다.->HOME?]][[더는 지아를 믿지 않는다.->CUT_OFF]]</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->UNSENT]]</span></div>
+
+</div>
+
+:: CUT_OFF [경민현준 문현준 H07] {"position":"1550,850","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->IF//ELSE]]</div>
+
+<div class="f5-added f5-gm">
+
+/* 이미지 제거 gm9 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>결국 지아도 똑같았다.</p>
+
+<p>나를 이해하는 척했을 뿐이야.</p>
+
+/* (연출: 카카오톡 대화창. 지아에게 메시지를 입력한다.) */
+
+<p class="f5-dl">이제 됐어. 더는 너한테 부탁하지 않을게.</p>
+
+/* (연출: 메시지 전송. 한동안 답장이 오지 않음) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 잠깐만. 그런 뜻이 아니었어.</p>
+
+/* (연출: 도플갱어가 대화창을 닫는다. 알림음이 끊기고 화면이 어두워짐) */
+
+<p>이제 혼자 해결하는 수밖에 없다.</p>
+
+<div class="f5-gm-fig"><img src="{{IMG:gm10}}" alt=""></div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->TRACE.log]]</span></div>
+
+</div>
+
+:: TRACE.log [경민현준 문현준 H08] {"position":"1550,1000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->CUT_OFF]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 늦은 밤, 노트북 앞에 앉아 있는 도플갱어) */
+
+/* 이미지 제거 gm11 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>어디에 있을까.</p>
+
+/* (연출: 노트북 화면에 과거 학교 단체 대화방과 공유 자료들이 열린다.) */
+
+<p>분명 걔와 관련된 기록이 남아 있을 거야.</p>
+
+/* (연출: 오래된 단체 대화방을 스크롤하다가 이현의 프로필을 발견한다.) */
+
+<p>찾았다.</p>
+
+/* (이미지: 프로필 정보 아래에 표시된 전화번호) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm12}}" alt=""></div>
+
+<p>이 번호…… 아직도 쓰고 있겠지?</p>
+
+/* (연출: 번호를 휴대폰에 저장한다. 연락처 이름 입력란에 잠시 망설이다가 '이현'이라고 적는다.) */
+
+<p>이제 직접 확인해 보면 되겠네.</p>
+
+/* [연결] 다음 이야기는 OUTGOING_1의 이전 이야기(TRACE.log)로부터 역으로 이은 임시 연결입니다. */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->OUTGOING_1]]</span></div>
+
+</div>
+
+:: OUTGOING_1 [경민현준 문현준 H09] {"position":"1550,1150","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->TRACE.log]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 어두운 방. 휴대폰 연락처에 저장된 '이현'이라는 이름) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm13}}" alt=""></div>
+
+<p>드디어 찾았네.</p>
+
+/* (연출: 연락처를 누르고 통화 버튼 위에 손가락을 올린다.) */
+
+<p>무슨 말을 해야 하지?</p>
+
+/* (잠시 망설인다.) */
+
+<p>아니, 어차피 만나야 할 사람이잖아.</p>
+
+/* (연출: 통화 버튼을 누른다. 화면에 '이현에게 전화 거는 중'이라는 문구가 나타난다.) */
+
+<p class="f5-callcard">이현에게 전화 거는 중</p>
+
+/* (효과: 뚜르르…… 뚜르르……) */
+
+<p>받아.</p>
+
+/* (효과: 연결음이 계속 울린다.) */
+
+<p>제발 받아 줘.</p>
+
+/* (연출: 연결음이 끊기고 화면이 전환된다.) */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->수신]]</span></div>
+
+</div>
+
+:: UNSENT [경민현준 문현준 H10] {"position":"1350,1000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->IF//ELSE]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 늦은 밤, 침대에 누워 휴대폰을 바라보는 도플갱어 이현) */
+
+/* 이미지 제거 gm14 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>연락할까.</p>
+
+/* (연출: 지아와의 대화창을 열었다가 닫는 행동 반복) */
+
+<p>아니, 먼저 연락할 필요는 없어.</p>
+
+/* (이미지: 읽지 않은 메시지 없이 조용한 카카오톡 대화창) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm15}}" alt=""></div>
+
+/* (연출: 휴대폰 화면이 꺼지고 잠시 후 다시 켜짐) */
+
+<p>그래도 지아라면 이해해 줄 텐데.</p>
+
+/* (연출: 화면 암전) */
+
+<p>조금만 더 기다려 보자.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->INCOMING_1]]</span></div>
+
+</div>
+
+:: INCOMING_1 [경민현준 김경민 K01] {"position":"1350,1150","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->UNSENT]]</div>
+
+<div class="f5-added f5-gm">
+
+/* 이미지 제거 gm16 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+/* (연출: 카카오톡 알림음) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 아직 화났어?</p>
+
+<p class="f5-dl">아니.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그럼 내일 만나자. 할 얘기가 있어.</p>
+
+/* (이미지: 메시지를 읽으며 잠시 고민하는 도플갱어) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm17}}" alt=""></div>
+
+<p>먼저 연락할 생각은 없었는데.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-me">나:</span> 알겠어.</p>
+
+/* (연출: 휴대폰 화면이 꺼짐) */
+
+<p>지아는 역시 나를 외면하지 않았다.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->WATCH.exe]]</span></div>
+
+</div><<done>><<run setup.sfx.play('receive')>><</done>>
+
+:: HOME? [경민현준 김경민 K02] {"position":"1150,850","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->IF//ELSE]]</div>
+
+<div class="f5-added f5-gm">
+
+/* 이미지 제거 gm18 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>지아의 말이 계속 머릿속을 맴돌았다.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그땐 걔를 몰랐어.</p>
+
+<p>그래도 지아는 나와 같은 존재다. 나를 이해할 수 있을 거야.</p>
+
+/* (연출: 휴대폰을 꺼내 지아와의 대화창을 연다.) */
+
+/* (잠시 입력창을 바라보다 메시지를 보낸다.) */
+
+<p class="f5-dl">아까는 내가 심했어. 내일 만나서 얘기하자.</p>
+
+/* (연출: 메시지 전송 후 잠시 정적) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그래. 내일 보자.</p>
+
+/* (이미지: 휴대폰을 내려놓는 도플갱어의 손) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm19}}" alt=""></div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->RE:QUEST]]</span></div>
+
+</div>
+
+:: RE:QUEST [경민현준 김경민 K03] {"position":"1150,1000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->HOME?]]</div>
+
+<div class="f5-added f5-gm">
+
+/* 이미지 제거 gm20 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 걔에 대해 더 알아야겠어.</p>
+
+<p class="f5-dl">이미 충분히 알고 있잖아.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 네가 아는 걔 말고, 내가 직접 만난 걔.</p>
+
+/* (이미지: 지아의 휴대폰 화면. 본체 이현의 사진) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm21}}" alt=""></div>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 당분간 걔를 관찰해 줘. 누구를 만나고, 어디에 가는지.</p>
+
+<p class="f5-dl">그걸 알아서 뭘 하게?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 빈틈을 찾아야지.</p>
+
+/* (연출: 잠시 정적. 지아가 시선을 피한다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그리고 아직은 먼저 움직이지 마.</p>
+
+<p class="f5-dl">알겠어.</p>
+
+/* 이미지 제거 gm22 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>지아는 여전히 내 편이었다.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->WATCH.exe]]</span></div>
+
+</div>
+
+:: WATCH.exe [경민현준 김경민 K04] {"position":"1150,1300","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->RE:QUEST]]</div>
+
+<div class="f5-added f5-gm">
+
+/* 이미지 제거 gm23 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>지아의 부탁대로 걔를 지켜보기로 했다.</p>
+
+/* (이미지: 강의실에서 친구들과 웃고 있는 본체 이현) */
+
+/* 이미지 제거 gm24 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>별다를 것 없는 하루였다. 적어도 겉보기에는.</p>
+
+/* (연출: 본체 이현이 복도에서 지아를 발견하고 다가간다.) */
+
+/* 이미지 제거 gm25 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>그런데 왜 저렇게 웃는 거지?</p>
+
+<div class="f5-gm-fig"><img src="{{IMG:gm26}}" alt=""></div>
+
+/* (이미지: 멀리서 두 사람을 바라보는 도플갱어의 시점. 지아의 웃는 얼굴을 확대) */
+
+<p>나와 있을 때는 본 적 없는 표정이었다.</p>
+
+/* (연출: 휴대폰을 꺼내 지아에게 메시지를 보낸다.) */
+
+<p class="f5-dl">지금 걔랑 같이 있어?</p>
+
+/* (연출: 메시지를 보낸 뒤 화면에 '읽음' 표시가 나타남. 답장은 오지 않음) */
+
+<p>무슨 얘기를 하고 있는 거야?</p>
+
+/* 이미지 제거 gm27 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+/* (이미지: 지아와 본체 이현이 각자 다른 방향으로 걸어간다.) */
+
+<p>뭔가 잘못되고 있다.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->OPEN//GAP]]</span></div>
+
+</div>
+
+:: OPEN//GAP [경민현준 김경민 K05] {"position":"1150,1450","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->WATCH.exe]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 본체 이현을 관찰하던 도플갱어. 휴대폰이 진동한다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 걔에 대해 알아냈어.</p>
+
+<p class="f5-dl">뭔데?</p>
+
+/* 이미지 제거 gm28 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 내일 혼자 무인 출력실에 간대. 수업 끝나고 바로.</p>
+
+<p class="f5-dl">거기서 뭘 하려고?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 전에 놓고 간 물건이 있나 봐. 내가 같이 가서 확인해 볼게.</p>
+
+/* (연출: 잠시 입력 중 표시가 나타나다 사라짐) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그때 네가 들어와.</p>
+
+<p class="f5-dl">드디어 기회가 온 거네.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 이번엔 실수하지 마.</p>
+
+<div class="f5-gm-fig"><img src="{{IMG:gm29}}" alt=""></div>
+
+/* (이미지: 휴대폰 화면을 바라보는 도플갱어의 얼굴) */
+
+<p>이제 걔를 직접 마주할 수 있다.</p>
+
+/* (연출: 화면 암전. 무인 출력실의 프린터 작동음) */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->CHAT://2]]</span></div>
+
+</div>
+
+:: CHAT://2 [경민현준 김경민 K06] {"position":"1150,1600","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->OPEN//GAP]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 침대에 누워 휴대폰을 바라보는 지아. 연락처에는 똑같은 이름을 가진 두 사람이 떠 있다.) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm30}}" alt=""></div>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 누구한테 먼저 연락해야 하지……</p>
+
+/* (연출: 본체 이현과 도플갱어 이현의 대화창이 번갈아 나타난다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 둘 다 이현인데.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 한쪽에는 약속을 했고, 다른 한쪽은 그냥 지나칠 수가 없어.</p>
+
+/* (연출: 메시지 입력창이 나타나고 선택지가 등장한다.) */
+
+<p>나는 어떤 문자를 보내야할까</p>
+
+<div class="f5-choice-col">[[야 자냐?->CRACK.sys]][[내일 계획대로 진행하자->SYNC://2]]</div>
+
+/* [연결] 이전 이야기는 OPEN//GAP의 다음 이야기로부터 역으로 이은 임시 연결입니다. */
+
+</div>
+
+:: CRACK.sys [경민현준 김경민 K07] {"position":"950,1750","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->CHAT://2]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 어두운 방. 침대에 앉아 휴대폰을 바라보는 지아.) */
+
+/* 이미지 제거 gm31 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+/* (연출: 화면에 본체 이현의 연락처가 떠 있다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 내가 왜 이렇게까지 고민하는 걸까.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 처음에는 당연히 걔를 도와야 한다고 생각했어. 나도 같은 존재였으니까.</p>
+
+/* (이미지: 과거 도플갱어와 함께했던 순간이 스쳐 지나간다.) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm32}}" alt=""></div>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 하지만 직접 만나 본 이현은 내가 알던 이현과 다르지 않았어.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 똑같은 얼굴, 똑같은 기억. 어쩌면 그아이도 자신이 진짜라고 믿고 있을 뿐일지도 몰라.</p>
+
+/* (연출: 지아가 휴대폰을 꼭 쥔다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> [[한쪽이 사라져야 한다면->BAIT.exe]]…… 정말 그게 이현이어야 할까?</p>
+
+/* (잠시 침묵) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 아니. 적어도 내가 아무것도 하지 않은 채 걔가 사라지게 둘 수는 없어.</p>
+
+/* (연출: 지아가 본체 이현의 연락처를 누른다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 내가 내린 선택이 틀리지 않았으면 좋겠어.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->UnConnect]]</span></div>
+
+</div>
+
+:: BAIT.exe [경민현준 김경민 K08] {"position":"950,1900","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->CRACK.sys]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 늦은 오후, 무인 출력실 앞에 도착한 도플갱어) */
+
+/* 이미지 제거 gm33 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p>지아는 아직 안 왔나?</p>
+
+/* (연출: 휴대폰을 확인한다. 지아에게서 온 메시지가 보인다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 먼저 가 있어. 조금 늦을 것 같아.</p>
+
+<p class="f5-dl">알겠어. 기다릴게.</p>
+
+/* (이미지: 텅 빈 무인 출력실. 도플갱어가 주변을 살피며 기다린다.) */
+
+/* 이미지 제거 gm34 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+/* (시간이 흐른다. 휴대폰 화면에는 아무런 연락도 오지 않는다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-me">나:</span> 이상하네. 벌써 이렇게 늦을 리가 없는데.</p>
+
+/* (연출: 지아에게 전화를 걸지만 연결되지 않는다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-me">나:</span> 설마……</p>
+
+/* (이미지: 휴대폰 화면에 본체 이현과 지아가 함께 있는 사진이 떠오른다. 또는 두 사람이 만났다는 사실을 보여주는 단서가 발견된다.) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm35}}" alt=""></div>
+
+<p>처음부터 나를 여기로 보내려던 거였어?</p>
+
+/* (잠시 침묵) */
+
+<p>결국 너도 걔를 선택한 거구나.</p>
+
+/* (연출: 도플갱어의 표정이 굳는다. 휴대폰을 강하게 움켜쥔다.) */
+
+<p>이제 누구도 믿지 않아.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->CUT_OFF]]</span></div>
+
+</div>
+
+:: SYNC://2 [경민현준 김경민 K09] {"position":"1550,1750","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->CHAT://2]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 늦은 밤, 지아의 휴대폰에 도플갱어의 답장이 도착한다.) */
+
+/* 이미지 제거 gm36 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p class="f5-dl">내일이면 끝나는 거지?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 응. 이번에는 내가 확실히 도와줄게.</p>
+
+/* (연출: 다음 날, 무인 출력실. 지아와 도플갱어가 마주 서 있다.) */
+
+<p class="f5-dl">정말 괜찮겠어?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 이제 와서 망설일 이유는 없잖아.</p>
+
+<p class="f5-dl">걔가 오면 어떻게 할 생각이야?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 네가 직접 이야기해. 걔도 결국 너와 같은 이현이니까.</p>
+
+/* (잠시 침묵) */
+
+<p class="f5-dl">만약 걔가 거부하면?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 그때는 네가 원하는 대로 해.</p>
+
+/* (이미지: 무인 출력실 문이 닫히고, 두 사람의 그림자가 나란히 드리워진다.) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm37}}" alt=""></div>
+
+<p>이제 물러설 곳은 없었다.</p>
+
+/* [연결] 이전 이야기는 CHAT://2의 선택지로부터, 다음 이야기는 유닛명 변경표의 순서(공조→대면)로부터 이은 임시 연결입니다. */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->FACE://FACE]]</span></div>
+
+</div>
+
+:: FACE://FACE [경민현준 김경민 K10] {"position":"1550,1900","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->SYNC://2]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 무인 출력실. 문이 열리고 본체 이현이 안으로 들어온다.) */
+
+/* 이미지 제거 gm38 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 지아? 무슨 일이야? 갑자기 보자고 하더니.</p>
+
+/* (연출: 이현의 시선이 지아 옆에 서 있는 사람에게 향한다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> <span class="f5-slowtype" data-text="……누구야?" aria-label="……누구야?"></span></p>
+
+/* (한글자씩천천히 나오게) */
+
+/* (이미지: 도플갱어가 천천히 고개를 든다. 이현과 똑같은 얼굴이 드러난다.) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm39}}" alt=""></div>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 뭐야……?</p>
+
+<p class="f5-dl">오랜만이네. 이현.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 너…… 나잖아.</p>
+
+<p class="f5-dl">이제야 제대로 마주 보네.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 지아, 이게 대체 무슨 일이야?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 미안해. 하지만 네가 알아야 할 일이 있어.</p>
+
+<p class="f5-dl">설명할 필요 없어. 내가 직접 말해 줄게.</p>
+
+/* (도플갱어가 이현에게 한 걸음 다가간다.) */
+
+<p class="f5-dl">우리 둘 중 하나만 남을 수 있다면, 누가 남아야 할까?</p>
+
+/* (잠시 침묵. 이현은 대답하지 못한다.) */
+
+/* [연결] 이 유닛의 이전/다음 이야기는 대본에 적혀 있지 않아 SYNC://2 → FACE://FACE → SELECT_1 순서로 이은 임시 연결입니다. */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->SELECT_1]]</span></div>
+
+</div><<done>><<run setup.initGm()>><</done>>
+
+:: SELECT_1 [경민현준 김경민 K11] {"position":"1550,2050","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->FACE://FACE]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 무인 출력실. 서로 마주 선 두 명의 이현. 지아는 조금 떨어진 곳에서 두 사람을 바라본다.) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm40}}" alt=""></div>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 지아, 너도 알고 있었던 거야?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 응…… 미안해.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 그럼 지금까지 나랑 이야기했던 지아는……</p>
+
+<p class="f5-dl">이제 와서 그런 걸 따져서 뭐 하게?</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 너는 대체 뭘 원하는데?</p>
+
+<p class="f5-dl">간단해. 네가 사라지는 거야.</p>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 내가 사라지면 네가 진짜가 되는 거라고 생각해?</p>
+
+<p class="f5-dl">적어도 네가 남아 있는 것보다는 낫겠지.</p>
+
+/* (연출: 도플갱어가 이현에게 다가간다. 이현은 뒷걸음질 친다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> 잠깐. 정말 이 방법밖에 없는 거야?</p>
+
+<p class="f5-dl">이제 와서 무슨 소리야. 네가 도와주겠다고 했잖아.</p>
+
+/* (잠시 침묵. 지아가 고개를 숙인다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-jia">지아:</span> ……알아. 미안해.</p>
+
+/* (연출: 지아가 도플갱어의 옆으로 다가선다. 두 사람의 그림자가 이현을 향해 겹쳐진다.) */
+
+<p class="f5-dl">걱정하지 마. 금방 끝날 거야.</p>
+
+/* (이미지: 화면에 노이즈가 발생하고 이현의 모습이 일그러진다. 나방의 날갯짓 소리가 점점 커진다.) */
+
+/* 이미지 제거 gm41 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+/* [연결] 대본의 이전이야기가 「SELECT_1」(자기 자신)로 적혀 있어, FACE://FACE로 이은 임시 연결입니다. 팀 확인 필요. */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->MERGE.exe]]</span></div>
+
+</div>
+
+:: MERGE.exe [경민현준 김경민 K12] {"position":"1550,2200","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->SELECT_1]]</div>
+
+<div class="f5-added f5-gm">
+
+/* (이미지: 무인 출력실. 화면이 심하게 일그러지고 이현의 모습이 나방의 날갯짓과 함께 흐려진다.) */
+
+<div class="f5-gm-fig"><img src="{{IMG:gm42}}" alt=""></div>
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 지아…… 잠깐만……</p>
+
+<p class="f5-dl">이제 끝내자.</p>
+
+/* (화면 암전. 나방이 날아가는 소리와 함께 두 사람의 목소리가 겹친다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-hyun">이현:</span> 내가…… 먼저였잖아.</p>
+
+<p class="f5-dl">아니. 내가……</p>
+
+/* (소리가 끊긴다.) */
+
+/* (잠시 후, 희미한 빛과 함께 휴대폰 화면이 켜진다.) */
+
+/* (이미지: 바닥에 떨어진 휴대폰. 화면에는 '이현'이라는 이름이 표시되어 있다.) */
+
+/* 이미지 제거 gm43 (v0.6.6 팀 확정: 유닛당 핵심 장면만 유지) */
+
+/* (연출: 누군가 휴대폰을 집어 든다. 얼굴은 보여주지 않는다.) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-me">나:</span> ……끝난 건가?</p>
+
+/* (잠시 침묵) */
+
+<p class="f5-dl"><span class="f5-sp f5-sp-me">나:</span> 이제 돌아가야겠다.</p>
+
+/* (연출: 화면이 서서히 어두워진다.) */
+
+/* (암전된 화면에 마지막 문장이 나타난다.) */
+
+<p class="f5-alt"><span class="f5-alt-n">세상에는</span> <span class="f5-alt-i">수많은</span> <span class="f5-alt-n">가짜가</span> <span class="f5-alt-i">존재한다.</span> <span class="f5-alt-n">하지만</span> <span class="f5-alt-i">진짜가</span> <span class="f5-alt-n">사라지고</span> <span class="f5-alt-i">하나의</span> <span class="f5-alt-n">가짜만</span> <span class="f5-alt-i">남았다면,</span> <span class="f5-alt-n">그것은</span> <span class="f5-alt-i">여전히</span> <span class="f5-alt-n">가짜일까?</span></p>
+
+/* (정상글씨체 기울임체로 번갈아가며) → 단어마다 번갈아 적용 */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->덮어씌우시겠습니까?]]</span></div>
+
+</div>
+
+:: 덮어씌우시겠습니까? [경민현준 분기끝 김경민 K13] {"position":"1550,2350","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->MERGE.exe]]</div>
+
+<div class="f5-added f5-gm" id="f5-ow">
+
+/* (하단 문장들이 한 줄에 출력되며 1초 안에 한 글자씩 빠르게 순서대로 나타남.) */
+
+<p class="f5-ow-line" data-text="……끝난 건가?" hidden></p>
+
+<p class="f5-ow-line" data-text="덮어쓰기는 완료된 것 같은데." hidden></p>
+
+<div class="f5-ow-stage f5-ow-fig" hidden><img class="f5-ow-base" src="{{IMG:gm45}}" alt="이현 폴더와 7J207ZiE 폴더"><span class="f5-ow-cover" hidden></span><img class="f5-ow-ghost" src="{{IMG:gm45}}" alt="" hidden aria-hidden="true"><svg class="f5-ow-cursor" viewBox="0 0 24 24" hidden aria-hidden="true"><path d="M3 2l15 9.5-6.6 1.3 3.9 7.2-2.8 1.5-3.9-7.2L4.5 18z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+
+<p class="f5-ow-line" data-text="아무도 없는 무인출력실 컴퓨터 화면이 움직인다" hidden></p>
+
+<p class="f5-ow-line" data-text="흠…… 에코가 간섭한 덕분에 생각보다 쉽게 끝났네." hidden></p>
+
+<p class="f5-ow-line" data-text="그런데 이상하지 않아?" hidden></p>
+
+<p class="f5-ow-line" data-text="분명 하나를 덮어썼는데, 어느 쪽이 남은 건지는 알 수가 없잖아." hidden></p>
+
+/* (잠시 화면이 멈춘다.) */
+
+<span class="f5-ow-pause" data-ms="1400" hidden></span>
+
+<p class="f5-ow-line" data-text="이대로 끝내도 괜찮을까?" hidden></p>
+
+/* (컴퓨터 마우스가 파일을 옮김) */
+
+<span class="f5-ow-mouse" hidden></span>
+
+/* (같은 파일이 있습니다.) (연출: 잠시 후 덮어쓰기 여부를 묻는 창이 나타난다.) (덮어씌우시겠습니까?) 예 → 더블갱어 / 아니요 → Suc/cess? */
+
+<div id="f5-ow-end" hidden>
+
+<div class="f5-sf-dlg f5-ow-dlg"><div class="f5-sf-dtitle">같은 파일이 있습니다.</div><div class="f5-sf-dbody">덮어씌우시겠습니까?</div><div class="f5-sf-dbtn f5-ow-btns">[[예->더블갱어]][[아니요->Suc/cess?]]</div></div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->더블갱어]]</span></div>
+
+</div>
+
+</div><<done>><<run setup.initOverwrite()>><</done>>
+
+:: Who? [대본반영 M30] {"position":"900,2850","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->수신]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>“야!”</p>
+
+<p>“…….”</p>
+
+<p>“매칭 시작됐어!”</p>
+
+<p>“아!?”</p>
+
+<p>어제 받은 [[전화->수신]] 탓에 집중이 잘 되지 않았다. 잠을 못 잔 탓인가. 망할 장난 전화.</p>
+
+<p>“어라? 너 지원 포지션한다며.”</p>
+
+<p>현준이 녀석은 어이없다는 듯, 나를 바라봤다.</p>
+
+<p>“나 지금까지 계속 탱커했던거 잊었어?”</p>
+
+<p>“너 저번에 나랑 [[과제 때문에 얘기한 날->기억]] 기억 안 나? 그때 같이 PC방 와서 앞으로 지원하기로 했다며.”</p>
+
+<p>한 적 없다. 얘랑 과제 얘기. 분명 난 지아하고만 했었다.</p>
+
+<p>“<span class="f5-shake">현준아.</span>”</p>
+
+<p>아닐거다. 아닐거야.</p>
+
+<p>“그때 나 뭐 이상한 거 있었어?”</p>
+
+<p>“이상한거?”</p>
+
+<p>키보드와 마우스를 정신없이 누르며 현준은 잠시 생각하다 입을 열었다.</p>
+
+<p>“아! 너가 커피 한 모금도 안 마신거? …야!?”</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->시선]]</span></div>
+
+</div>
+
+:: 시선 [대본반영 M31] {"position":"900,3000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->Who?]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>폐가 찢어질 거 같다.</p>
+
+<p>얼마나 뛴 걸까. 숨이 찬다.</p>
+
+<p><button type="button" class="f5-inline-btn" data-reveal="f5-si-a" data-hide="1">잠시 둘러본다.</button></p>
+
+<div id="f5-si-a" hidden>
+
+<div class="f5-photo-img"><img src="{{IMG:street_gaze}}" alt="밤의 길거리"></div>
+
+<p>참 많이도 뛰어왔네.</p>
+
+<p>“…….”</p>
+
+<p>내가 하나 더 있는게 틀림없다.</p>
+
+<p>나 대신 내 지인이랑 얘기하고, 나처럼 돌아다니는 게 또 있는거다.</p>
+
+<p>“도플갱어.”</p>
+
+<p>도시 괴담이 떠올랐다. 서로 똑같은 사람이 돌아다니며 서로 마주치면 죽는… 그런 도시괴담이.</p>
+
+<p>7KO867OA7JeQ7IScIOqzhOyGjSDsi5zshKDsnbQg64qQ6ru07KeE64ukLiDsi6vri6Qu</p>
+
+<p class="f5-lead-link">[[주위를 둘러본다.->7Iuc7ISg]]</p>
+
+</div>
+
+/* (누르면 아래 문장으로 전부 교체 → 유닛 7Iuc7ISg 로 이동) */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->또각65iQ6rCBCg==]]</span></div>
+
+</div><<done>><<run setup.initGm()>><</done>>
+
+:: 7Iuc7ISg [대본반영 M32] {"position":"1050,3000","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->시선]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>7Y+Q6rCAIOywouyWtOyniCDqsbAg6rCZ64ukLgoK</p>
+
+<p>CuyWvOuniOuCmCDrm7Qg6rG46rmMLiDsiKjsnbQg7LCs64ukLgo=</p>
+
+<div class="f5-photo-img f5-eyes-still"><img src="{{IMG:eyes_cafe}}" alt="가게 유리창마다 박혀 이쪽을 바라보는 수많은 눈, 밤의 길거리"></div>
+
+<p>7LC4IOunjuydtOuPhCDrm7DslrTsmZTrhKQuCg&#61;&#61;</p>
+
+<p>“…….”</p>
+
+<p>64K06rCAIO2VmOuCmCDrjZQg7J6I64qU6rKMIO2LgOumvOyXhuuLpC4=</p>
+
+<p>64KYIOuMgOyLoCDrgrQg7KeA7J247J20656RIOyWmOq4sO2VmOqzoCwg64KY7LKY65+8IOuPjOyVhOuLpOuLiOuKlCDqsowg65iQIOyeiOuKlOqxsOuLpC4K</p>
+
+<p>4oCc64+E7ZSM6rCx7Ja0LuKAnQo=</p>
+
+<p>64+E7IucIOq0tOuLtOydtCDrlqDsmKzrnpDri6QuIOyEnOuhnCDrmJHqsJnsnYAg7IKs656M7J20IOuPjOyVhOuLpOuLiOupsCDshJzroZwg66eI7KO87LmY66m0IOyjveuKlOKApiDqt7jrn7Ag64+E7Iuc6rS064u07J20LiA=</p>
+
+<p><button type="button" id="f5-reach" class="f5-inline-btn" data-text="싫어" data-next="또각65iQ6rCBCg==">주변에서 계속 시선이 느껴진다. 싫다.</button></p>
+
+/* (누르면 화면에 ‘싫어’라는 글자가 도배되고 2초후 또각65iQ6rCBCg== 유닛으로 이동) */
+
+/* [연결] 대본에는 이 유닛의 이전/다음 이야기가 없고, 시선 유닛의 「주위를 둘러본다.」(문장 전부 교체)로 이어집니다. 팀 확인 필요. */
+
+</div><<done>><<run setup.initReach()>><</done>>
+
+:: 또각65iQ6rCBCg== [대본반영 M33] {"position":"900,3150","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->시선]]</div>
+
+<div class="f5-added f5-gm">
+
+<div class="f5-photo-img f5-photo-tall"><img src="{{IMG:faucet}}" alt="세면대에 물이 쏟아지는 수도꼭지"></div>
+
+<p>“커헉...켈록...”</p>
+
+<p>불쾌하다불쾌하다불쾌하다</p>
+
+<p><button type="button" id="f5-tg-up" class="f5-inline-btn">고개를 든다.</button></p>
+
+<div id="f5-tg-a" hidden>
+
+<div id="f5-tg-moth" class="f5-photo-img f5-photo-tall f5-tg-moth"><img src="{{IMG:moth_face}}" alt="거울 앞, 얼굴이 나방으로 뒤덮인 이현"></div>
+
+<p id="f5-tg-thud" class="f5-shake" hidden>쿵!</p>
+
+<p><button type="button" id="f5-tg-mirror" class="f5-inline-btn" hidden>다시 거울을 본다.</button></p>
+
+</div>
+
+<div id="f5-tg-b" hidden>
+
+<div class="f5-photo-img f5-photo-tall"><img src="{{IMG:normal_face}}" alt="거울 앞, 정상으로 돌아온 이현의 얼굴"></div>
+
+<p>그래. 잘못 본 거였어.</p>
+
+<p>“참 나.”</p>
+
+<p>이게 뭐하는 거람.</p>
+
+<p>또각. 또각.</p>
+
+<p>“응?”</p>
+
+</div>
+
+/* (1.5초 후 이미지가 빠르게 내려가면서 사라짐) */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->Me러]]</span></div>
+
+</div><<done>><<run setup.initTtogak()>><</done>>
+
+:: Me러 [대본반영 M34] {"position":"900,3300","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->또각65iQ6rCBCg==]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>매달렸다.</p>
+
+<p>마치 밧줄에 목이 매달린 것처럼.</p>
+
+<p>목에서 느껴지는 소름끼침이 마치 나방이 목에 둘러진 것 같다.</p>
+
+<p><button type="button" id="f5-me-btn" class="f5-inline-btn">수, 숨이…</button></p>
+
+/* (누르면 1초 동안 점점 화면이 하얗게 변하다 Suc/cess?유닛으로 이동) */
+
+/* 이전이야기 「Me러」(자기 자신)는 오타 — 민규님 확인 2026-12-10: 앞 유닛(또각…)이 맞음 */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->Suc/cess?]]</span></div>
+
+</div><<done>><<run setup.initMe()>><</done>>
+
+:: Suc/cess? [대본반영 M35] {"position":"900,3450","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->Me러]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>늘 거울에서 보던 이목구비.</p>
+
+<p>내 얼굴이다.</p>
+
+<p>목에 붉은 손자국이 감겨있었지만 누가 뭐라해도 나였다.</p>
+
+<p>정신을 잃었을 뿐, 숨은 쉬고 있었다.</p>
+
+<p>“…….”</p>
+
+<p>왜 확실히 끝내지 않을걸까.</p>
+
+<p>이제와서 멈추기라도 하고 싶었던걸까.</p>
+
+<p class="f5-suc-wrap"><button type="button" id="f5-suc-reach" class="f5-suc-reach">손을 뻗는다.</button></p>
+
+<div id="f5-suc-after" hidden>
+
+<p class="f5-buzz">우웅!!!</p>
+
+<div class="f5-photo-img f5-photo-tall"><img src="{{IMG:call_2cost}}" alt="2COst에게서 걸려 오는 수신 전화"></div>
+
+<div class="f5-choice-col">[[전화를 받는다->Choice]][[하던 걸 계속한다->Nameless story]]</div>
+
+</div>
+
+<div id="f5-suc-msg" class="f5-center-msg" hidden>이런 선택은 타인에게 맡기지 마.</div>
+
+/* 이전이야기-Me러로 이동 / 다음이야기-누르면 녹색 글자로 화면 중앙에 ‘이런 선택은 타인에게 맡기지 마.’(2초)라고 나타나고 다시 해당 유닛으로 이동 */
+
+<div class="f5-story-next"><span class="f5-next"><a id="f5-suc-next" role="button" tabindex="0">다음 이야기</a></span></div>
+
+</div><<done>><<run setup.initSuc()>><</done>>
+
+:: Nameless story [대본반영 M36] {"position":"750,3600","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->Suc/cess?]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>평범한 이야기로 끝이 나버렸네.</p>
+
+<p>애초에 기대를 할 필요도 없는 그런 이야기.</p>
+
+<p>공주님과 왕자님이 오래오래 행복하게 살았습니다, 말을 잘 듣던 아이는 마침내 행복해졌습니다.</p>
+
+<p>지겨워라.</p>
+
+<p>결국 이것도 이현의 선택이니까. [[이대로 둘까.->계속되는 알람음]]</p>
+
+<p>아니면... 또 다른, 혹시나 있을 만약에 [[기대볼까.->Suc/cess?]]</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->계속되는 알람음]]</span></div>
+
+</div>
+
+:: Choice [대본반영 M37] {"position":"1050,3600","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->Suc/cess?]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>살아있다.</p>
+
+<p>완전히 똑같은 목소리. 몇 번이고 들었던 그 목소리가.</p>
+
+<p>휴대폰 너머에서 들려왔다.</p>
+
+<p>또한.</p>
+
+<p>지금까지 내가 잘못을, 잘못이 아니라고 말해줬다.</p>
+
+<p>“…….”</p>
+
+<p>깨우자.</p>
+
+<p>깨어나면 얘기하자.</p>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->story]]</span></div>
+
+</div>
+
+:: story [대본반영 M38] {"position":"1050,3750","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->Choice]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>나에게 이야기를 들었다.</p>
+
+<p>나에게 이야기를 했다.</p>
+
+<p>사소하게 지나쳤던 일이 너무 크게 바뀌어있었다.</p>
+
+<p>지금은 크게 신경쓰지 않던 그 일이.</p>
+
+<p>그때는 크게 신경쓰지 않았던 그 일이.</p>
+
+<p>이렇게 큰 차이가 될 줄은 몰랐다.</p>
+
+<p>거울로 착각할 만한 걸 봤다.</p>
+
+<p>비슷하지만 서로 다른, 어느 한 시점부터 확실하게 다르다고 할 수 있는 그것을</p>
+
+<p>나라고 할 수 있을까?</p>
+
+<p><button type="button" class="f5-inline-btn" data-reveal="f5-st-a" data-hide="1">과제의 답을 생각해본다.</button></p>
+
+<div id="f5-st-a" hidden>
+
+<div class="f5-photo-img"><img src="{{IMG:theseus_answer}}" alt="테세우스의 배 — 이 역설의 답은 간단하다"></div>
+
+<p><button type="button" class="f5-inline-btn" data-reveal="f5-st-b" data-hide="1">너는 나야?</button></p>
+
+<div id="f5-st-b" hidden>
+
+<p>“너는 나야?”</p>
+
+<p>동시에 던져진 말.</p>
+
+<p><button type="button" class="f5-inline-btn" data-reveal="f5-st-c" data-hide="1">답을 말한다.</button></p>
+
+<div id="f5-st-c" hidden>
+
+<p>“지금 생각해보니 둘 다 나네.”</p>
+
+<p>“왜 이걸 이제야 알았을까.”</p>
+
+<p>도플갱어니 뭐니. 사실은 그냥 나였다.</p>
+
+<div class="f5-photo-img f5-photo-tall"><img src="{{IMG:two_selves}}" alt="나란히 앉은 두 명의 나"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->같은 파일이 있습니다.]]</span></div>
+
+</div><<done>><<run setup.initGm()>><</done>>
+
+:: 같은 파일이 있습니다. [대본반영 M39] {"position":"1050,3900","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->story]]</div>
+
+<div class="f5-added f5-gm">
+
+<div id="f5-sf-lines" class="f5-sf-lines" data-lines="아. 해결됐나?|이제 시도해볼까."></div>
+
+<div id="f5-sf-ui" class="f5-sf" hidden><div class="f5-sf-win" id="f5-sf-left"><div class="f5-sf-title">대상 폴더</div><div class="f5-sf-body" id="f5-sf-leftbody"><span class="f5-sf-empty">비어 있음</span></div></div><div class="f5-sf-win"><div class="f5-sf-title">원본 폴더</div><div class="f5-sf-body"><div class="f5-sf-file" id="f5-sf-file" tabindex="0" aria-label="파일 (왼쪽으로 드래그)"><span class="f5-sf-ico">▤</span><span>파일</span></div></div></div><p class="f5-sf-hint" id="f5-sf-hint">오른쪽 파일을 왼쪽으로 드래그</p><div id="f5-sf-dlg" class="f5-sf-dlg" hidden><div class="f5-sf-dtitle">같은 파일이 있습니다.</div><div class="f5-sf-dbody"><span id="f5-sf-dmsg"></span><div class="f5-sf-bar" id="f5-sf-barwrap" hidden><i id="f5-sf-bar"></i></div></div><div class="f5-sf-dbtn"><button type="button" id="f5-sf-retry" class="f5-chat-option">다시 시도</button></div></div></div>
+
+<div id="f5-sf-after" hidden>
+
+<p>버그는 진짜 예상이 안 가네. 에코가 간섭한 덕에 쉽게 끝난 감이 있지만.</p>
+
+<p>흠. [[이대로 갈까?->더블갱어]]</p>
+
+<p>아니면... [[다른 가능성도 구경해볼까.->Suc/cess?]]</p>
+
+</div>
+
+/* (참고용 이미지. 오른쪽 파일을 왼쪽으로 드래그하면 ‘같은 파일이 있습니다.’가 뜨고 다시 시도 누르면 덮어쓰기 진행중...창이 뜨고 게이지가 다 차면 덮어쓰기 완료. 가 뜸) — 폴더/파일 이름은 대본에 없어 임시로 「대상 폴더/원본 폴더/파일」 로 표기 */
+
+<div class="f5-story-next"><span id="f5-sf-next" class="f5-next" hidden>[[다음 이야기->더블갱어]]</span></div>
+
+</div><<done>><<run setup.initSameFile()>><</done>>
+
+:: 더블갱어 [대본반영 M40] {"position":"1050,4050","size":"100,100"}
+<div class="f5-prev-top">[[이전 이야기->story]]</div>
+
+<div class="f5-added f5-gm">
+
+<p>나는 사라졌다.</p>
+
+<p>사라졌다고 하는게 맞나 싶기도 하다.</p>
+
+<p>살다보면 온갖 이상한 경험을 한다고 하지만 자기 자신이랑, 그것도 다른 기억을 가진 자신이랑 대화하게 될 줄은 몰랐다.</p>
+
+<p>“야. 이현. 이거 봤어?”</p>
+
+<p>지아가 옆에서 보여준 영상에는…</p>
+
+<p class="f5-lead-link"><a class="f5-glitch-a" href="https://sites.google.com/view/hnustoryfivejo/1%EB%B6%80-%EC%96%B4%EB%96%A4-%EA%B8%B0%EC%82%AC/1%EB%B6%80-%EC%96%B4%EC%84%9C%EC%98%A4%EC%84%B8%EC%9A%94-%ED%8C%94%EB%8F%84%EC%9C%A0%EB%9E%8C" target="_blank" rel="noopener"><span class="f5-glitch-text" data-text="그게 있었다.">그게 있었다.</span></a></p>
+
+
+/* 「그게 있었다.」 → 5팀 구글 사이트 「어서오세요, 팔도유람!」(새 탭), 다음 이야기 → 인트로 페이지 — 민규님 확인 2026-12-10 */
+
+<div class="f5-story-next"><span class="f5-next">[[다음 이야기->F5 : 같은 파일이 있습니다.]]</span></div>
+
+</div>
