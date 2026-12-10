@@ -39,7 +39,8 @@ def page(path, title, desc, body, extra=""):
 <meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}blog/banner.png"><meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<!-- 검색엔진 소유 확인 태그는 여기에 추가: google-site-verification / naver-site-verification -->
+<meta name="google-site-verification" content="-qT5l6W0xN_R02nQaI0HOToC5u9mhPkcUGKgkSoG39Y" />
+<!-- 네이버 소유 확인 태그(naver-site-verification)는 여기에 추가 -->
 {ld}
 <style>{CSS}</style></head><body>
 <header><nav><a href="{BASE}blog/">블로그 홈</a><a href="{BASE}blog/units.html">유닛 목록</a><a href="{BASE}">작품 읽기</a><a href="https://imbada01.itch.io/f5-hypernarrative">itch.io</a></nav></header>
