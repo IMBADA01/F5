@@ -16,6 +16,15 @@ SRC = ROOT / "src"
 
 STORY_NAME = "흔적의 도시 - F5 같은 파일이 있습니다"
 PAGE_TITLE = "흔적의 도시 | F5 : 같은 파일이 있습니다."
+SEO_META = (
+    '<meta name="description" content="하이퍼서사 《흔적의 도시》 속 인터랙티브 작품 〈F5 : 같은 파일이 있습니다.〉 — 같은 얼굴, 같은 기억을 가진 두 이현. 79개 유닛을 클릭으로 오가는 Twine 하이퍼서사.">\n'
+    '<link rel="canonical" href="https://imbada01.github.io/F5/">\n'
+    '<meta property="og:type" content="website">\n'
+    '<meta property="og:title" content="F5 : 같은 파일이 있습니다. | 흔적의 도시 하이퍼서사">\n'
+    '<meta property="og:description" content="새로고침해도 사라지지 않는 오류. 같은 얼굴, 같은 기억을 가진 두 이현의 하이퍼서사.">\n'
+    '<meta property="og:url" content="https://imbada01.github.io/F5/">\n'
+    '<meta property="og:image" content="https://imbada01.github.io/F5/blog/banner.png">\n'
+    '<meta name="twitter:card" content="summary_large_image">')
 IFID = "006F1EC0-6E25-4503-9939-198E6FAC95C3"      # 기존 작품과 동일 IFID 유지
 START = "F5 : 같은 파일이 있습니다."
 TAG_COLORS = {"원본": "green", "원본수정": "blue", "노션추가": "purple",
@@ -119,6 +128,7 @@ def build():
     page = fmt.replace("{{STORY_NAME}}", esc(PAGE_TITLE)).replace("{{STORY_DATA}}", storydata)
     ver = (ROOT / "VERSION").read_text().strip() if (ROOT / "VERSION").exists() else "dev"
     page = page.replace("<head>", '<head>\n<meta name="f5-version" content="%s">' % ver, 1)
+    page = page.replace("<head>", '<head>\n' + SEO_META, 1)
     (ROOT / "F5-Twine.html").write_text(page, encoding="utf-8")
     (ROOT / "index.html").write_text(page, encoding="utf-8")
     print(f"OK  F5-Twine.html / index.html  {len(page)/1e6:.2f} MB  유닛 {len(passages)}개")

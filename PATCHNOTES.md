@@ -153,3 +153,7 @@
 
 ## v0.2 ~ v0.1 — 2026-11-14 ~
 - 기존 작품 복구(배너·이미지), Twine에서 편집 가능한 구조, 크레딧, 이전/다음 이야기 버튼 정리
+
+## 블로그 추가 (blog-v0.1)
+- `blog/` 소개 페이지·유닛 목록(79개), `sitemap.xml`, `robots.txt` 추가 (`tools/make_blog.py` 로 생성)
+- 작품 페이지에 검색용 description / canonical / Open Graph 메타 태그 추가 (`build.py` SEO_META)
