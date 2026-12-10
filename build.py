@@ -18,6 +18,7 @@ STORY_NAME = "흔적의 도시 - F5 같은 파일이 있습니다"
 PAGE_TITLE = "흔적의 도시 | F5 : 같은 파일이 있습니다."
 SEO_META = (
     '<meta name="google-site-verification" content="-qT5l6W0xN_R02nQaI0HOToC5u9mhPkcUGKgkSoG39Y" />\n'
+    '<meta name="naver-site-verification" content="3781d578bbe781e2de46ef1df2241635c00bafd3" />\n'
     '<meta name="description" content="하이퍼서사 《흔적의 도시》 속 인터랙티브 작품 〈F5 : 같은 파일이 있습니다.〉 — 같은 얼굴, 같은 기억을 가진 두 이현. 79개 유닛을 클릭으로 오가는 Twine 하이퍼서사.">\n'
     '<link rel="canonical" href="https://imbada01.github.io/F5/">\n'
     '<meta property="og:type" content="website">\n'
