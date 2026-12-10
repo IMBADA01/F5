@@ -1,0 +1,57 @@
+
+<div class="moth-scene">
+
+  <div class="moth-opening">
+    <p>베개로 애써 귀를 막았다.</p>
+
+    <p>
+      핸드폰은 내 반응을 조롱하듯
+      더욱 짧은 간격으로 울리기 시작했다.
+    </p>
+  </div>
+
+  <div class="moth-phone-area">
+  <div class="moth-phone"><div class="moth-phone-screen"><span>05:00</span><div class="moth-alert">카카오톡</div></div></div>
+  <p class="moth-sound">지잉… 지잉…</p>
+</div>
+
+  <div class="moth-narration">
+    <p>
+      시끄럽게 울리는 핸드폰을 구석으로 집어던지고
+      화장실에 갔다.
+    </p>
+
+    <p>
+      세수라도 한다면 이 불쾌함이 줄어들겠지.
+    </p>
+  </div>
+
+  <div class="moth-light-words"><span>가</span><span>볍</span><span>게</span></div>
+
+  <button id="moth-mirror-button"
+          class="moth-mirror-button"
+          type="button">
+    얼굴을 씻어내고 거울을 보았다.
+  </button>
+
+  <div id="moth-mirror-reveal"
+       class="moth-mirror-reveal"
+       hidden>
+
+    <div class="moth-mirror-frame">
+      <div class="moth-mirror-glass">
+        <img class="moth-mirror-image" src="{{IMG:mirror}}" alt="김이 서린 거울에 비친 젖은 머리의 인물">
+      </div>
+    </div>
+
+    <p class="moth-mirror-caption">
+      거울 속을 바라보았다.
+    </p>
+
+  </div>
+
+</div>
+
+<<done>>
+  <<run setup.initMothScene()>>
+<</done>>

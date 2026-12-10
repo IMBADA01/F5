@@ -1,0 +1,24 @@
+
+<div class="intro-scene">
+
+  <div class="intro-time">토요일 오전 5:00</div>
+
+  <div class="intro-photo">
+    <img
+  	src="{{IMG:phone}}"
+  	alt="침대 위에 놓인 휴대폰"
+  >
+  </div>
+
+  <div class="intro-story">
+    <p>토요일 오전 5시부터 예의 없이 울리는 알람 소리.</p>
+
+    <p>이게 몇 번째인지 모르겠다.</p>
+
+    <p>머리맡에서 여전히 시끄럽게 울리는 핸드폰을 향해….</p>
+  </div>
+
+  <div class="intro-choices"><div class="intro-choice">[[손을 뻗는다.->6rmo7KeQ]]</div><div class="intro-choice">[[애써 무시한다.->나방 발생]]</div></div>
+
+</div>
+

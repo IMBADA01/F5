@@ -1,23 +1,24 @@
-# F5 — 같은 파일이 있습니다.
+# F5 : 같은 파일이 있습니다. — 복원본 (2026-11-14)
 
-**흔적의 도시** 하이퍼서사 프로젝트 (Twine / SugarCube)
+## 파일 구성
+| 경로 | 설명 |
+|---|---|
+| `F5-Twine.html` | **하나로 두 가지 용도.** 브라우저에서 바로 실행되고, Twine 2에서 가져오기(Import)도 된다. SugarCube 2.37.3 런타임 포함 |
+| `index.html` | `F5-Twine.html`과 동일(GitHub Pages / itch.io 진입점). 더 이상 `parts/`를 읽지 않는다 |
+| `src/story.twee` | 모든 유닛의 원고. 유닛 이름·태그·Twine 좌표 포함 |
+| `src/story.css`, `src/story.js` | 원본 CSS/JS 위에 2026-11-14 추가분을 덧붙인 것(추가분은 주석으로 구분) |
+| `src/story.orig.css`, `src/story.orig.js` | 잘린 원본에서 꺼낸 CSS/JS 그대로(비교용) |
+| `src/assets/` | `phone.webp`, `mirror.webp`(원본 그대로), `banner-recovered.png`(무손실 복구본), `banner-recovered.webp`(HTML 삽입용) |
+| `vendor/` | SugarCube 2.37.3 포맷 소스(공식 v2.37.3 소스를 직접 빌드) + 라이선스 |
+| `build.py` | `python3 build.py` → `F5-Twine.html`, `index.html` 생성. 깨진 링크가 있으면 빌드가 중단된다 |
+| `REPORT.md` | 분석·복구·미해결 보고 |
 
-## 실행 방법
+## 작업 방법 (두 가지 중 편한 쪽)
+1. **Twine에서 편집:** Twine → 라이브러리 → 가져오기 → `F5-Twine.html`. 수정 후 "파일로 게시"한 HTML을 저장소의 `F5-Twine.html`/`index.html`에 덮어쓴다.
+   (이 경우 `src/`와 어긋나므로, 이후에는 Twine 쪽을 기준으로 삼는다.)
+2. **코드로 편집:** `src/story.twee` 등을 수정하고 `python3 build.py` 실행.
 
-- `index.html`은 `parts/f5-01.txt`부터 `parts/f5-13.txt`까지 순서대로 읽어서 원본 HTML을 재구성합니다.
-- 브라우저에서 `index.html`을 파일로 직접 열면 fetch 제한 때문에 동작하지 않을 수 있습니다. **GitHub Pages 같은 정적 웹 서버에서 실행**하세요.
-- 분할 파일의 이름/순서/내용은 바꾸지 마세요. 13개 파일 전체가 있어야 작동합니다.
+유닛 태그(Twine에서 색으로 보임): `원본`(초록) · `원본수정`(파랑) · `노션추가`(보라) · `재구성`(노랑, 유실 후 다시 만든 것) · `미완성`(빨강) · `보존분기`.
 
-## GitHub Pages 배포
-
-1. Repository **Settings → Pages**로 이동합니다.
-2. **Build and deployment**의 Source를 **Deploy from a branch**로 선택합니다.
-3. Branch를 **main**, 폴더를 **/(root)**로 선택한 뒤 저장합니다.
-4. Pages가 게시된 뒤 주소에서 작품을 열어 확인합니다.
-
-> 저장소가 Private이라면 계정/요금제의 GitHub Pages 공개 및 접근 지원 여부를 확인하세요. 공개 저장소로 전환하기 전에는 작품에 포함된 코드와 이미지에 공개해도 되는 자료만 있는지 점검하세요.
-
-## 구성
-
-- `index.html`: 분할된 Twine HTML 파일을 로딩하는 웹 진입점
-- `parts/f5-01.txt` ~ `parts/f5-13.txt`: 기존 작품의 분할 원본
+## 대본 문서
+`docs/대본/` 에 전체 대본과 임바다 갈래 대본이 있습니다(읽기용). 자세한 내용은 `docs/대본/README.md`.
